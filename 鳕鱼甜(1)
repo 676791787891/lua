@@ -1,0 +1,5518 @@
+local t1 = {}
+local v2 = unpack or table.unpack
+local t2 = {}
+local s1 = "    loser\n"
+t2[29] = getmetatable
+local v5 = not t2[29]
+
+if not v5 then
+    t2[29] = s1
+    t1.value1 = not setmetatable
+    v5 = t1.value1
+
+    if not t1.value1 then
+        t1.value2 = not type
+        t1.value1 = t1.value2
+
+        if not t1.value2 then
+            t1.value1 = s1
+            t1.value3 = not select
+            t1.value2 = t1.value3
+
+            if not t1.value3 then
+                function t1.value4(_, ...)
+                    while true do
+                    end
+                end
+
+                t1.value3 = type
+                t1.value5 = select
+                t1.value6 = pcall
+                t1.value7 = getmetatable
+
+                local t3 = {
+					__index = t1.value4
+				}
+
+                t1.value8 = {}
+                t1.value2 = s1
+                t1.value7 = t1.value3(t1.value5(2, t1.value6(t1.value7, (setmetatable(t1.value8, t3)))).__index)
+                t1.value10 = t1.value7 ~= "function"
+                t1.value3 = t1.value10
+
+                if not t1.value10 then
+                    t1.value7 = not pcall
+                    t1.value10 = t1.value7
+                    t1.value3 = s1
+
+                    if not t1.value7 then
+                        t1.value5 = not debug
+                        t1.value7 = t1.value5
+                        t1.value10 = s1
+
+                        if not t1.value5 then
+                            t1.value9 = s1
+                            t1.value7 = not rawget
+                            t1.value5 = t1.value7
+
+                            if not t1.value7 then
+                                local v7 = not rawset
+
+                                t1.value7 = v7
+
+                                if not v7 then
+                                    t1.value7 = s1
+                                    t1.value4 = not pcall(rawset, {}, " ", " ")
+
+                                    local value4 = t1.value4
+
+                                    if not t1.value4 then
+                                        t1.value8 = not select
+                                        t1.value4 = t1.value8
+
+                                        if not t1.value8 then
+                                            t1.value6 = not getfenv
+                                            t1.value8 = t1.value6
+
+                                            if not t1.value6 then
+                                                t1.value4 = s1
+                                                t1.value5 = select(1, pcall(getfenv, 69)) == true
+                                                t1.value6 = t1.value5
+
+                                                if not t1.value5 then
+                                                    t1.value6 = not select(2, pcall(rawget, debug, "info"))
+                                                    t1.value5 = t1.value6
+
+                                                    if not t1.value6 then
+                                                        t1.value5 = s1
+                                                        t1.value8 = #select(2, pcall(rawget, debug, "info"))(getfenv, "n") <= 1
+                                                        t1.value6 = t1.value8
+
+                                                        if not t1.value8 then
+                                                            t1.value6 = s1
+                                                            t1.value11 = #select(2, pcall(rawget, debug, "info"))(print, "n") <= 1
+                                                            t1.value8 = t1.value11
+
+                                                            if not t1.value11 then
+                                                                t1.value12 = not select(2, pcall(rawget, debug, "info"))(print, "s") == "[C]"
+                                                                t1.value11 = t1.value12
+
+                                                                if not t1.value12 then
+                                                                    t1.value8 = s1
+                                                                    t1.value12 = not select(2, pcall(rawget, debug, "info"))(require, "s") == "[C]" or select(2, pcall(rawget, debug, "info"))(function()
+                                                                    end, "s") == "[C]"
+
+                                                                    local value12 = t1.value12
+                                                                    local _ = t1.value8
+
+                                                                    t1.value11 = value12
+                                                                end
+
+                                                                t1.value8 = t1.value11
+                                                            end
+
+                                                            local _ = t1.value6
+
+                                                            t1.value6 = t1.value8
+                                                        end
+
+                                                        local value6 = t1.value6
+                                                        local _ = t1.value5
+
+                                                        t1.value5 = value6
+                                                    end
+
+                                                    t1.value6 = t1.value5
+                                                end
+
+                                                local value6 = t1.value6
+                                                local _ = t1.value4
+
+                                                t1.value8 = value6
+                                            end
+
+                                            t1.value4 = t1.value8
+                                        end
+
+                                        value4 = t1.value4
+                                    end
+
+                                    local _ = t1.value7
+
+                                    t1.value7 = value4
+                                end
+
+                                t1.value5 = t1.value7
+                            end
+
+                            local _ = t1.value9
+
+                            t1.value7 = t1.value5
+                        end
+
+                        local value7 = t1.value7
+                        local _ = t1.value10
+
+                        t1.value10 = value7
+                    end
+
+                    local value10 = t1.value10
+                    local _ = t1.value3
+
+                    t1.value3 = value10
+                end
+
+                local value3 = t1.value3
+                local _ = t1.value2
+
+                t1.value2 = value3
+            end
+
+            local value2 = t1.value2
+            local _ = t1.value1
+
+            t1.value1 = value2
+        end
+
+        v5 = t1.value1
+    end
+
+    local _ = t2[29]
+end
+if v5 then
+    return false and tostring("    loser\n") or nil
+end
+local t4 = {
+	value1 = game:GetService("Players"),
+	value2 = game:GetService("RunService"),
+	value3 = game:GetService("UserInputService"),
+	value4 = game:GetService("Workspace"),
+	value5 = game:GetService("ReplicatedStorage"),
+	value6 = game:GetService("StarterGui"),
+	value7 = game:GetService("CoreGui")
+}
+
+t4.value8 = t4.value1.LocalPlayer
+t4.value9 = t4.value4.CurrentCamera
+t4.value10 = tick
+t4.value11 = os.clock
+t1.value10 = math
+local _ = t1.value10.abs
+t4.value12 = math.clamp
+t4.value13 = math.random
+t4.value14 = math.floor
+t1.value6 = table.insert
+local _ = table.remove
+t4.value15 = string.find
+t4.value16 = task.wait
+t4.value17 = task.spawn
+local _ = task.cancel
+t2[1] = { nil }
+t1.value5 = {
+	Notification = "Notification",
+	Error = "Error",
+	Success = "Success",
+	Enabled = "Enabled",
+	Disabled = "Disabled",
+	Settings = "Settings",
+	MainMenu = "Main",
+	FogRemoval = "NoFog",
+	ShrinkToGUI = "Shrink UI",
+	ResetUIPosition = "Reset UI Position",
+	HideUI = "Hide/Show UI",
+	CloseUI = "Close UI",
+	GUN = "GUN",
+	AimBot = "AimBot",
+	WallCheck = "Wall Check",
+	AimPart = "Aim Part",
+	MaxDistance = "Max Distance",
+	BulletAura = "Bullet Aura",
+	BulletAuraMode = "Mode",
+	ModeNear = "Near",
+	ModeCrosshair = "Crosshair",
+	ShootWalk = "Shoot Walk",
+	FastReload = "Fast Reload",
+	ReloadSpeed = "Reload Speed",
+	RaiseAcceleration = "Raise Acceleration",
+	IncreasedAccuracy = "Increased Accuracy",
+	Tool = "Tool",
+	KillAura = "Melee Kill Aura",
+	AttackRange = "Attack Range",
+	AttackCooldown = "Attack Cooldown",
+	TurretRotate = "Turret Cannon Speed",
+	TurretSpeed = "Rotation Speed",
+	FastSwing = "Fast Swing",
+	SwingFactor = "Swing Speed Factor",
+	HorseSpeed = "Horse Speed Mod",
+	HorseAcceleration = "Acceleration",
+	HorseCanter = "Canter Speed",
+	HorseTurn = "Turn Speed",
+	HorseClimb = "Climb Angle",
+	AutoRepair = "Auto Repair",
+	Player = "Player",
+	HitBox = "HitBox",
+	ExpandSize = "Expand Size",
+	HitboxTransparency = "Transparency",
+	ESP = "ESP",
+	SimpleChams = "Simple (dots only)",
+	HealthBar = "Health Bar",
+	SpecialESP = "Special Player ESP",
+	SpecialPlayer = "Special Player Name",
+	AntiDrown = "Anti Drown",
+	HighJump = "High Jump (Impulse)",
+	JumpPower = "Jump Power",
+	Teleport = "Teleport",
+	Noclip = "Noclip",
+	SpeedMod = "Speed Mod",
+	SpeedValue = "Speed Value",
+	Spider = "Spider",
+	Target = "Target",
+	Status = "Status",
+	Shoot = "Shoot",
+	Cooldown = "Cooldown",
+	Ready = "Ready",
+	NoTarget = "No Target",
+	NoWeapon = "No Weapon",
+	FixedUI = "Fixed UI",
+	RaiseCheck = "Aiming Check",
+	OnlyMelee = "Only Melee",
+	SilentMode = "Silent Aim",
+	TeamCheck = "Team Check",
+	MissChance = "Miss Chance",
+	RammerSpeed = "Rammer Speed",
+	RammerSpeedValue = "Speed Coeff",
+	RammerSpeedOn = "Enable",
+	AutoShoot = "Auto Shoot",
+	FireRate = "Shots/sec",
+	RepairInterval = "Repair Interval (sec)"
+}
+t4.value18 = {
+	Chinese = {
+		Notification = "通知",
+		Error = "错误",
+		Success = "成功",
+		Enabled = "已启用",
+		Disabled = "已关闭",
+		Settings = "设置",
+		MainMenu = "Main",
+		FogRemoval = "除雾",
+		ShrinkToGUI = "缩小UI",
+		ResetUIPosition = "重置UI位置",
+		HideUI = "隐藏/显示UI",
+		CloseUI = "关闭UI",
+		GUN = "GUN",
+		AimBot = "自瞄",
+		WallCheck = "墙体检测",
+		AimPart = "瞄准部位",
+		MaxDistance = "最大距离",
+		BulletAura = "心脏骤停",
+		BulletAuraMode = "模式",
+		ModeNear = "附近",
+		ModeCrosshair = "准心",
+		ShootWalk = "射击时行走",
+		FastReload = "加速换弹",
+		ReloadSpeed = "换弹速度",
+		RaiseAcceleration = "抬枪加速",
+		IncreasedAccuracy = "提升射击精度",
+		Tool = "Tool",
+		KillAura = "近战杀戮",
+		AttackRange = "攻击距离",
+		AttackCooldown = "攻击冷却",
+		TurretRotate = "炮台旋转速度",
+		TurretSpeed = "旋转速度",
+		FastSwing = "快速挥刀",
+		SwingFactor = "挥刀速度倍数",
+		HorseSpeed = "马速度修改",
+		HorseAcceleration = "加速度",
+		HorseCanter = "奔跑速度",
+		HorseTurn = "转向速度",
+		HorseClimb = "爬坡角度",
+		AutoRepair = "自动修复建筑",
+		Player = "Player",
+		HitBox = "Hitbox",
+		ExpandSize = "扩展大小",
+		HitboxTransparency = "透明度",
+		ESP = "ESP",
+		SimpleChams = "简化显示(仅圆点)",
+	HealthBar = "绘制血量",
+	SpecialESP = "指定玩家特殊ESP",
+	SpecialPlayer = "特殊ESP玩家名",
+	SpecialESPColor = "特殊ESP颜色",
+	SpecialESPR = "特殊颜色 R",
+	SpecialESPG = "特殊颜色 G",
+	SpecialESPB = "特殊颜色 B",
+		AntiDrown = "耐淹王",
+		HighJump = "高跳",
+		JumpPower = "跳跃力度",
+		Teleport = "传送",
+		Noclip = "穿墙",
+		SpeedMod = "修改速度",
+		SpeedValue = "速度大小",
+		Spider = "失败的曼",
+		Target = "目标",
+		Status = "状态",
+		Shoot = "骤停",
+		Cooldown = "冷却",
+		Ready = "就绪",
+		NoTarget = "无目标",
+		NoWeapon = "无武器",
+		FixedUI = "固定UI位置",
+		RaiseCheck = "举枪检测",
+		OnlyMelee = "仅近战",
+		SilentMode = "silent aim",
+		TeamCheck = "队伍检测",
+		MissChance = "概率失枪",
+		TargetPriority = "目标优先",
+		PriorityHealth = "血量最低优先",
+		PriorityCrosshair = "屏幕中心优先",
+		RammerSpeed = "换炮加速",
+		RammerSpeedValue = "加速系数",
+		RammerSpeedOn = "开启",
+		AutoShoot = "无限子弹",
+		FireRate = "射速",
+		RepairInterval = "修复间隔(秒)"
+	},
+	English = t1.value5
+}
+t2[2] = { nil }
+
+local Chinese = t4.value18.Chinese
+t2[3] = { nil }
+t4.value19 = Chinese
+t4.value20 = false
+t4.value21 = {}
+t2[2][1] = 0.005
+t2[4] = { nil }
+t2[5] = { nil }
+t2[5][1] = {
+	"Leaves",
+	"Bush"
+}
+t2[6] = { nil }
+t2[7] = { nil }
+t2[8] = { nil }
+t2[9] = { nil }
+t2[9][1] = {
+	"Terrain",
+	"Glass"
+}
+t4.value22 = (function(p2)
+    return function(p3)
+        if not p3 then
+            return false
+        end
+
+        local p3Name = p3.Name
+
+        for _, v in ipairs(p2[1]) do
+            if string.find(p3Name, v, 1, true) then
+                return true
+            end
+        end
+
+        return false
+    end
+end)(t2[5])
+
+local v32 = (function(p4)
+    return function(p5)
+        if not p5 then
+            return false
+        end
+
+        local p5Name = p5.Name
+
+        for _, v in ipairs(p4[1]) do
+            if string.find(p5Name, v, 1, true) then
+                return true
+            end
+        end
+
+        return false
+    end
+end)(t2[9])
+
+t2[10] = { nil }
+t4.value23 = v32
+function t4.value24(p6, p7)
+    if not p6 then
+        return true
+    end
+
+    if not (function()
+        local raycastParams = RaycastParams.new()
+
+        raycastParams.FilterType = Enum.RaycastFilterType.Exclude
+        raycastParams.FilterDescendantsInstances = {
+			t4.value8.Character,
+			p6.Parent
+		}
+
+        local Unit = (p6.Position - p7).Unit
+        local Magnitude = (p6.Position - p7).Magnitude
+        local value4 = t4.value4
+        local v410 = Unit * Magnitude
+        local raycastResult = value4:Raycast(p7, v410, raycastParams)
+
+        if not raycastResult then
+            return false
+        end
+
+        local Instance2 = raycastResult.Instance
+
+        if not Instance2 or not Instance2:IsA("BasePart") then
+            return false
+        end
+
+        if t4.value23(Instance2) then
+            return true
+        end
+
+        local v413 = t4.value22(Instance2)
+
+        if not v413 then
+            v413 = Instance2.Transparency >= 0.5 or not Instance2.CanCollide
+        end
+
+        if v413 then
+            return t4.value4:Raycast(raycastResult.Position + Unit * 0.2, Unit * (Magnitude - raycastResult.Distance - 0.2), raycastParams) ~= nil
+        end
+
+        return true
+    end)() then
+        return false
+    end
+
+    if not (function()
+        local raycastParams = RaycastParams.new()
+
+        raycastParams.FilterType = Enum.RaycastFilterType.Exclude
+        raycastParams.FilterDescendantsInstances = {
+			t4.value8.Character,
+			p6.Parent
+		}
+
+        local Unit = (p6.Position - p7).Unit
+        local Magnitude = (p6.Position - p7).Magnitude
+        local v417 = p7
+        local n1 = 0
+
+        while Magnitude > 0.1 and n1 < 10 do
+            n1 += 1
+
+            local raycastResult = t4.value4:Raycast(v417, Unit * Magnitude, raycastParams)
+
+            if not raycastResult then
+                return false
+            end
+
+            local Instance3 = raycastResult.Instance
+            local Magnitude2 = (raycastResult.Position - v417).Magnitude
+
+            if not (Instance3 and Instance3:IsA("BasePart")) then
+                return false
+            end
+
+            if not t4.value22(Instance3) then
+                return true
+            end
+
+            v417 = raycastResult.Position + Unit * 0.1
+            Magnitude -= Magnitude2
+        end
+
+        return false
+    end)() then
+        return false
+    end
+
+    return true
+end
+local v33 = (function(p8)
+    return function(p9, p10)
+        if not p9 then
+            return false
+        end
+
+        local timestamp = tick()
+        local v425 = p10 or p9
+        local v426 = t4.value21[v425]
+
+        if v426 and timestamp - v426.time < p8[1] then
+            return v426.visible
+        end
+
+        local CFramePosition = t4.value9.CFrame.Position
+        local v428 = not t4.value24(p9, CFramePosition)
+
+        t4.value21[v425] = {
+			visible = v428,
+			time = timestamp
+		}
+
+        return v428
+    end
+end)(t2[2]);
+(function()
+    local ScreenGui = Instance.new("ScreenGui", t4.value7)
+
+    ScreenGui.Name = "LanguageSelector"
+    ScreenGui.ResetOnSpawn = false
+
+    local Frame = Instance.new("Frame", ScreenGui)
+
+    Frame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+    Frame.BackgroundTransparency = 0.5
+    Frame.Size = UDim2.new(1, 0, 1, 0)
+
+    local Frame2 = Instance.new("Frame", Frame)
+
+    Frame2.BackgroundColor3 = Color3.fromRGB(25, 25, 30)
+    Frame2.Size = UDim2.new(0.3, 0, 0.2, 0)
+    Frame2.Position = UDim2.new(0.5, 0, 0.5, 0)
+    Frame2.AnchorPoint = Vector2.new(0.5, 0.5)
+
+    local TextLabel = Instance.new("TextLabel", Frame2)
+
+    
+
+    local TextButton = Instance.new("TextButton", Frame2)
+
+    TextButton.Text = "中文 (Chinese)"
+    TextButton.BackgroundColor3 = Color3.fromRGB(35, 35, 40)
+    TextButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+    TextButton.Size = UDim2.new(0.8, 0, 0.25, 0)
+    TextButton.Position = UDim2.new(0.1, 0, 0.35, 0)
+    TextButton.Font = Enum.Font.SourceSans
+    TextButton.TextSize = 16
+
+    local TextButton2 = Instance.new("TextButton", Frame2)
+
+    TextButton2.Text = "English (英语)"
+    TextButton2.BackgroundColor3 = Color3.fromRGB(35, 35, 40)
+    TextButton2.TextColor3 = Color3.fromRGB(255, 255, 255)
+    TextButton2.Size = UDim2.new(0.8, 0, 0.25, 0)
+    TextButton2.Position = UDim2.new(0.1, 0, 0.65, 0)
+    TextButton2.Font = Enum.Font.SourceSans
+    TextButton2.TextSize = 16
+    Instance.new("UICorner", Frame2).CornerRadius = UDim.new(0, 8)
+    Instance.new("UICorner", TextButton).CornerRadius = UDim.new(0, 5)
+    Instance.new("UICorner", TextButton2).CornerRadius = UDim.new(0, 5)
+
+    local function v93(p11)
+        p11.MouseEnter:Connect(function()
+            p11.BackgroundColor3 = Color3.fromRGB(45, 45, 50)
+        end)
+        p11.MouseLeave:Connect(function()
+            p11.BackgroundColor3 = Color3.fromRGB(35, 35, 40)
+        end)
+        p11.MouseButton1Down:Connect(function()
+            p11.BackgroundColor3 = Color3.fromRGB(25, 25, 30)
+        end)
+        p11.MouseButton1Up:Connect(function()
+            p11.BackgroundColor3 = Color3.fromRGB(45, 45, 50)
+        end)
+    end
+
+    v93(TextButton)
+    v93(TextButton2)
+    TextButton.MouseButton1Click:Connect(function()
+        t4.value19 = t4.value18.Chinese
+        t4.value20 = true
+        ScreenGui:Destroy()
+        t4.value6:SetCore("SendNotification", {
+			Title = "通知",
+			Text = "语言已设置为中文",
+			Icon = "",
+			Duration = 4
+		})
+    end)
+    TextButton2.MouseButton1Click:Connect(function()
+        t4.value19 = t4.value18.English
+        t4.value20 = true
+        ScreenGui:Destroy()
+        t4.value6:SetCore("SendNotification", {
+			Title = "Notification",
+			Text = "Language set to English",
+			Icon = "",
+			Duration = 4
+		})
+    end)
+
+    repeat
+        t4.value16()
+    until t4.value20
+
+    return true
+end)()
+t2[11] = { nil }
+t4.value25 = {
+	"",
+	""
+}
+task.spawn(function()
+    repeat
+        task.wait(5)
+
+        local value8Name = t4.value8.Name
+        local v95 = false
+
+        for _, v in ipairs(t4.value25) do
+            if value8Name == v then
+                v95 = false
+
+                break
+            end
+        end
+
+        if not v95 then
+            for _, player in ipairs(t4.value1:GetPlayers()) do
+                if player ~= t4.value8 then
+                    for _, v in ipairs(t4.value25) do
+                        if v == player.Name then
+                            v95 = true
+
+                            break
+                        end
+                    end
+                end
+
+                if v95 then
+                    break
+                end
+            end
+        end
+    until v95
+
+    t4.value8:Kick("还想祸害我？👿(Author Detected)")
+end)
+
+function t4.value26(p12, p13)
+    if not p13 then
+        p13 = t4.value19.Notification
+    end
+
+    local value6 = t4.value6
+    local str = tostring(p13)
+    local str2 = tostring(p12)
+
+    value6:SetCore("SendNotification", {
+		Title = str,
+		Text = str2,
+		Icon = "",
+		Duration = 4
+	})
+end
+local function v34()
+    if not t4.value8.Character then
+        return nil
+    end
+
+    for _, v in ipairs({
+		"Musket",
+		"Musketoon",
+		"CavalryPistol",
+		"OfficerPistol",
+		"Rifle",
+		"SkirMusket"
+	}) do
+        local v3 = t4.value8.Character:FindFirstChild(v)
+
+        if v3 then
+            return v3
+        end
+    end
+
+    return nil
+end
+local function v35(p14)
+    if not p14 then
+        return 7
+    end
+
+    local ok, result = pcall(function()
+        return require(t4.value5.ToolData[p14])
+    end)
+
+    if ok then
+        ok = result
+
+        if result then
+            ok = result.Properties and result.Properties.FireCooldown
+        end
+    end
+
+    if ok then
+        return result.Properties.FireCooldown
+    end
+
+    return ({
+		Musket = 10,
+		Musketoon = 10,
+		Rifle = 14,
+		CavalryPistol = 8.5,
+		OfficerPistol = 8.5,
+		SkirMusket = 10
+	})[p14] or 7
+end
+t2[10][1] = function(p15, p16, p17)
+    if not t4.value8.Character or not t4.value8.Character:FindFirstChild("HumanoidRootPart") then
+        return nil, nil
+    end
+    local ViewportSize = t4.value9.ViewportSize
+    local new = Vector2.new
+    local ViewportSizeX = ViewportSize.X
+    local ViewportSizeY = ViewportSize.Y
+    local v120 = new(ViewportSizeX / 2, ViewportSizeY / 2)
+    local v121
+    local v122 = p17 or 500
+    local part
+    for _, player in ipairs(t4.value1:GetPlayers()) do
+        if player ~= t4.value8 then
+            local v126 = p15
+
+            if p15 then
+                v126 = player.Team
+
+                if v126 then
+                    v126 = t4.value8.Team
+
+                    if v126 then
+                        v126 = player.Team == t4.value8.Team
+                    end
+                end
+            end
+
+            if not v126 and player.Character then
+                local Humanoid = player.Character:FindFirstChildOfClass("Humanoid")
+
+                if Humanoid then
+                    Humanoid = Humanoid.Health > 0
+                end
+
+                if Humanoid then
+                    local Head = player.Character:FindFirstChild("Head")
+                    local HumanoidRootPart = player.Character:FindFirstChild("HumanoidRootPart")
+                    local t5 = {}
+
+                    if Head then
+                        local v131, v132 = t4.value9:WorldToViewportPoint(Head.Position)
+
+                        if v132 then
+                            local Magnitude = (Vector2.new(v131.X, v131.Y) - v120).Magnitude
+
+                            if Magnitude < p17 then
+                                local insert = table.insert
+                                local HeadPosition = Head.Position
+
+                                insert(t5, {
+									part = Head,
+									screenDist = Magnitude,
+									position = HeadPosition
+								})
+                            end
+                        end
+                    end
+
+                    if HumanoidRootPart then
+                        local v136, v137 = t4.value9:WorldToViewportPoint(HumanoidRootPart.Position)
+
+                        if v137 then
+                            local Magnitude = (Vector2.new(v136.X, v136.Y) - v120).Magnitude
+
+                            if Magnitude < p17 then
+                                local insert = table.insert
+                                local HumanoidRootPartPosition = HumanoidRootPart.Position
+
+                                insert(t5, {
+									part = HumanoidRootPart,
+									screenDist = Magnitude,
+									position = HumanoidRootPartPosition
+								})
+                            end
+                        end
+                    end
+
+                    for _, v in ipairs(t5) do
+                        if v122 > v.screenDist and (not p16 or v33(v.part, player)) then
+                            v122 = v.screenDist
+                            part = v.part
+                            v121 = player
+                        end
+                    end
+                end
+            end
+        end
+    end
+
+    return v121, part
+end
+t2[6][1] = function(p18, p19)
+    if not t4.value8.Character or not t4.value8.Character:FindFirstChild("HumanoidRootPart") then
+        return nil
+    end
+    local HumanoidRootPartPosition = t4.value8.Character.HumanoidRootPart.Position
+    local n2 = 1000000000
+    local v147
+    local _ipairs = ipairs
+    for _, v150 in _ipairs(t4.value1:GetPlayers()) do
+        if v150 ~= t4.value8 then
+            local v151 = p18
+
+            if p18 then
+                v151 = v150.Team
+
+                if v151 then
+                    v151 = t4.value8.Team and v150.Team == t4.value8.Team
+                end
+            end
+
+            if not v151 and v150.Character then
+                _ipairs = v150.Character
+
+                local Humanoid = _ipairs:FindFirstChildOfClass("Humanoid")
+
+                if Humanoid then
+                    Humanoid = Humanoid.Health > 0
+                end
+
+                if Humanoid then
+                    _ipairs = v150.Character
+
+                    local HumanoidRootPart = _ipairs:FindFirstChild("HumanoidRootPart")
+
+                    if HumanoidRootPart then
+                        _ipairs = (HumanoidRootPart.Position - HumanoidRootPartPosition).Magnitude
+
+                        if _ipairs < n2 and (not p19 or v33(HumanoidRootPart, v150)) then
+                            v147 = v150
+                            n2 = _ipairs
+                        end
+                    end
+                end
+            end
+        end
+    end
+
+    return v147
+end
+t4.value27 = false
+t4.value28 = true
+t4.value29 = 100
+t4.value30 = 100
+t2[12] = { nil }
+
+function t4.value31(p20)
+    if p20 <= 0 then
+        return 1000
+    end
+
+    return math.floor(1000 / p20)
+end
+t4.value32 = false
+t4.value33 = false
+t4.value34 = "Random"
+t4.value35 = 150
+t4.value36 = true
+t2[13] = { nil }
+t2[14] = { nil }
+t4.value37 = true
+t4.value38 = 250
+-- 静默自瞄目标优先模式：Crosshair=屏幕中心优先，Health=血量最低优先
+t4.value110 = "Crosshair"
+-- 静默自瞄切换目标/优先级时清理墙体检测缓存。
+local function v40_ClearVisibilityCache()
+    t4.value21 = {}
+end
+t4.value39 = 0.2
+t4.value40 = 0.5825
+t4.value41 = false
+t4.value42 = 100
+t4.value43 = false
+t4.value44 = nil
+t4.value45 = nil
+t4.value46 = nil
+t2[15] = { nil }
+t2[16] = { nil }
+t4.value47 = nil
+t4.value48 = 0
+t2[8][1] = 0.005
+t4.value49 = nil
+t2[17] = { nil }
+t4.value50 = nil
+t4.value51 = nil
+t2[3][1] = 0
+t4.value52 = 0
+t2[15][1] = 1
+t4.value53 = nil
+t4.value54 = false
+t4.value55 = 0
+t2[16][1] = 0.05
+t2[18] = { nil }
+t4.value56 = {
+	{
+		dist = 50,
+		coef = 0.28
+	},
+	{
+		dist = 150,
+		coef = 0.33
+	},
+	{
+		dist = 200,
+		coef = 0.35
+	},
+	{
+		dist = 350,
+		coef = 0.39
+	},
+	{
+		dist = 500,
+		coef = 0.41
+	},
+	{
+		dist = 800,
+		coef = 0.43
+	},
+	{
+		dist = 1000,
+		coef = 0.45
+	}
+}
+function t4.value57(p21)
+    if p21 <= t4.value56[1].dist then
+        return t4.value56[1].coef
+    end
+
+    if p21 >= t4.value56[#t4.value56].dist then
+        return t4.value56[#t4.value56].coef
+    end
+
+    for i = 1, #t4.value56 - 1 do
+        local v157 = t4.value56[i]
+        local v158 = t4.value56[i + 1]
+
+        if p21 >= v157.dist and p21 < v158.dist then
+            local dist = v157.dist
+            local dist2 = v158.dist
+            local dist3 = v157.dist
+            local v162 = (p21 - dist) / (dist2 - dist3)
+
+            return v157.coef + (v158.coef - v157.coef) * v162
+        end
+    end
+
+    return t4.value56[#t4.value56].coef
+end
+function t4.value58(p22, p23)
+    if p23 == 0 then
+        return 0
+    end
+
+    local v165 = t4.value57(p22)
+
+    if p23 < 9 then
+        return v165 * 0.6
+    end
+
+    return v165
+end
+t4.value59 = nil
+t4.value60 = nil
+t4.value61 = nil
+local function v36()
+    if t4.value59 then
+        t4.value59:Destroy()
+    end
+
+    t4.value59 = Instance.new("ScreenGui", t4.value7)
+    t4.value59.Name = "TargetIndicator"
+    t4.value59.ResetOnSpawn = false
+    t4.value59.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+    t4.value60 = Instance.new("Frame", t4.value59)
+    t4.value60.Size = UDim2.new(0, 10, 0, 10)
+    t4.value60.BackgroundColor3 = Color3.fromRGB(0, 120, 255)
+    t4.value60.BackgroundTransparency = 0.3
+    t4.value60.BorderSizePixel = 0
+    t4.value60.Visible = false
+    Instance.new("UICorner", t4.value60).CornerRadius = UDim.new(1, 0)
+    t4.value61 = Instance.new("TextLabel", t4.value59)
+    t4.value61.BackgroundTransparency = 1
+    t4.value61.TextColor3 = Color3.new(1, 1, 1)
+    t4.value61.TextStrokeTransparency = 0
+    t4.value61.TextStrokeColor3 = Color3.new(0, 0, 0)
+    t4.value61.Font = Enum.Font.SourceSansBold
+    t4.value61.TextSize = 14
+    t4.value61.Size = UDim2.new(0, 220, 0, 44)
+    t4.value61.TextXAlignment = Enum.TextXAlignment.Center
+    t4.value61.TextYAlignment = Enum.TextYAlignment.Center
+    t4.value61.Visible = false
+end
+function t4.value62(p24, p25)
+    if not t4.value59 then
+        v36()
+    end
+
+    if p24 then
+        local ViewportSize = t4.value9.ViewportSize
+        local vector2 = Vector2.new(p24.X, p24.Y)
+        local v170 = vector2.X >= 0
+
+        if v170 then
+            v170 = vector2.X <= ViewportSize.X
+
+            if v170 then
+                v170 = vector2.Y >= 0 and vector2.Y <= ViewportSize.Y
+            end
+        end
+
+        if v170 then
+            t4.value60.Position = UDim2.new(0, vector2.X - 5, 0, vector2.Y - 5)
+            t4.value60.Visible = true
+
+            if p25 then
+                t4.value61.Text = t4.value14(p25 + 0.5) .. " studs"
+                t4.value61.Position = UDim2.new(0, vector2.X - 25, 0, vector2.Y + 10)
+                t4.value61.Visible = true
+
+                return
+            end
+
+            t4.value61.Visible = false
+
+            return
+        end
+
+        t4.value60.Visible = false
+        t4.value61.Visible = false
+
+        return
+    end
+
+    t4.value60.Visible = false
+    t4.value61.Visible = false
+end
+local function v37()
+    if not t4.value37 then
+        return true
+    end
+
+    local Character = t4.value8.Character
+
+    if not Character then
+        return false
+    end
+
+    local FirearmHandler = Character:FindFirstChild("FirearmHandler")
+
+    if FirearmHandler then
+        local ok, result = pcall(getsenv, FirearmHandler)
+
+        if ok and result then
+            local Stance = result.Stance
+
+            if Stance and string.match(Stance, "^Present") then
+                return true
+            end
+        end
+    end
+
+    return false
+end
+t4.value63 = (function(p26, p27)
+    return function()
+        if not t4.value37 then
+            return true
+        end
+
+        local timestamp = tick()
+
+        if timestamp - t4.value55 < p26[1] then
+            return t4.value54
+        end
+
+        local Character = t4.value8.Character
+
+        if not Character then
+            t4.value54 = false
+            t4.value55 = timestamp
+
+            return false
+        end
+
+        local FirearmHandler = Character:FindFirstChild("FirearmHandler")
+
+        if FirearmHandler then
+            local ok, result = pcall(getsenv, FirearmHandler)
+
+            if ok and result then
+                local Stance = result.Stance
+
+                if Stance and string.match(Stance, "^Present") then
+                    t4.value52 = timestamp
+                    t4.value54 = true
+                    t4.value55 = timestamp
+
+                    return true
+                end
+            end
+        end
+
+        if timestamp - t4.value52 < p27[1] then
+            t4.value54 = true
+            t4.value55 = timestamp
+
+            return true
+        end
+
+        t4.value54 = false
+        t4.value55 = timestamp
+
+        return false
+    end
+end)(t2[16], t2[15])
+
+function t4.value64()
+    if not t4.value37 then
+        return true
+    end
+
+    return t4.value63()
+end
+local function v38()
+    if not t4.value37 then
+        return true
+    end
+
+    return v37()
+end
+local function v39(p28)
+    local v179, v180 = t4.value9:WorldToViewportPoint(p28)
+
+    return Vector2.new(v179.X, v179.Y), v180
+end
+function t4.value65(p29, p30)
+    if not p29 then
+        return nil
+    end
+
+    local Head = p29:FindFirstChild("Head")
+    local HumanoidRootPart = p29:FindFirstChild("HumanoidRootPart")
+    local v185 = false
+    local v186 = false
+
+    if Head then
+        local _, v188 = v39(Head.Position)
+
+        if v188 and not t4.value24(Head, t4.value9.CFrame.Position) then
+            v185 = true
+        end
+    end
+
+    if HumanoidRootPart then
+        local HumanoidRootPartPosition = HumanoidRootPart.Position
+        local _, v191 = v39(HumanoidRootPartPosition)
+
+        if v191 and not t4.value24(HumanoidRootPart, t4.value9.CFrame.Position) then
+            v186 = true
+        end
+    end
+
+    if v185 and not v186 then
+        return Head
+    end
+
+    if v186 and not v185 then
+        return HumanoidRootPart
+    end
+
+    if v185 and v186 then
+        if ((if not (p30 <= 50) then (if not (p30 <= 150) then not (p30 <= 250) and 0 or 0.5 else 2) else 4)) >= t4.value13(1, 100) and Head then
+            return Head
+        end
+
+        local t6 = {
+			{
+				name = "HumanoidRootPart",
+				weight = 45
+			},
+			{
+				name = "UpperTorso",
+				weight = 40
+			},
+			{
+				name = "LowerTorso",
+				weight = 5
+			}
+		}
+        local v193 = t4.value13(1, 90)
+        local v194, v195, v196 = ipairs(t6)
+        local n3 = 0
+        local name
+
+        repeat
+            local v198
+
+            repeat
+                v196, v198 = v194(v195, v196)
+
+                if not v196 then
+                    return HumanoidRootPart or Head
+                end
+
+                n3 += v198.weight
+            until v193 <= n3
+
+            name = p29:FindFirstChild(v198.name)
+        until name
+
+        return name
+    end
+
+    return HumanoidRootPart or Head
+end
+t2[13][1] = function()
+    local t7 = {}
+    local _ipairs = ipairs
+    for _, v203 in _ipairs(t4.value1:GetPlayers()) do
+        if v203 ~= t4.value8 then
+            local Team = v203.Team
+
+            if Team then
+                Team = t4.value8.Team and v203.Team == t4.value8.Team
+            end
+
+            if not Team then
+                _ipairs = v203.Character
+
+                local v205 = _ipairs
+
+                if v205 then
+                    local Humanoid = v205:FindFirstChildOfClass("Humanoid")
+
+                    _ipairs = v205:FindFirstChild("HumanoidRootPart")
+
+                    if Humanoid then
+                        Humanoid = Humanoid.Health > 0 and _ipairs
+                    end
+
+                    if Humanoid then
+                        table.insert(t7, {
+							Character = v205,
+							Player = v203
+						})
+                    end
+                end
+            end
+        end
+    end
+
+    return t7
+end
+local v40 = (function(p31, p32)
+    return function()
+        if not t4.value8.Character then
+            return nil, nil
+        end
+        local HumanoidRootPart = t4.value8.Character:FindFirstChild("HumanoidRootPart")
+        if not HumanoidRootPart then
+            return nil, nil
+        end
+        local ViewportSize = t4.value9.ViewportSize
+        local new = Vector2.new
+        local ViewportSizeX = ViewportSize.X
+        local ViewportSizeY = ViewportSize.Y
+        local v441 = new(ViewportSizeX * 0.5, ViewportSizeY * t4.value40)
+        local v442
+        local v443 = t4.value110 == "Health" and math.huge or (t4.value38 + 1)
+        local v444
+        local value11 = t4.value11
+        local v446 = value11()
+        if t4.value110 == "Crosshair" and t4.value50 and t4.value50.Character then
+            local Character = t4.value50.Character
+            local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+
+            if Humanoid and Humanoid.Health > 0 then
+                local value51 = t4.value51
+
+                if value51 and Character == value51.Parent then
+                    local HumanoidRootPartPosition = HumanoidRootPart.Position
+                    local v451 = Character:FindFirstChild("HumanoidRootPart") and Character.HumanoidRootPart.Position
+
+                    if not v451 then
+                        v451 = Vector3.new(0, 0, 0)
+                    end
+
+                    if (HumanoidRootPartPosition - v451).Magnitude <= t4.value35 and (not t4.value36 or v33(value51, t4.value50)) then
+                        local v452, v453 = v39(value51.Position)
+
+                        if v453 and (v452 - v441).Magnitude <= t4.value38 then
+                            local value50 = t4.value50
+
+                            return {
+								Character = Character,
+								Player = value50
+							}, value51
+                        end
+                    end
+                end
+            end
+
+            t4.value50 = nil
+            t4.value51 = nil
+        elseif t4.value110 == "Health" then
+            t4.value50 = nil
+            t4.value51 = nil
+        end
+        for _, v in ipairs(p31[1]()) do
+            local Character = v.Character
+            local FindFirstChild = Character.FindFirstChild
+            local HumanoidRootPartPosition = HumanoidRootPart.Position
+            local v460 = FindFirstChild(Character, "HumanoidRootPart") and Character.HumanoidRootPart.Position
+
+            if not v460 then
+                v460 = Vector3.new(0, 0, 0)
+            end
+
+            local Magnitude = (HumanoidRootPartPosition - v460).Magnitude
+
+            if not (Magnitude > t4.value35) then
+                local v462 = if t4.value34 ~= "Random" then Character:FindFirstChild(t4.value34) or Character:FindFirstChild("HumanoidRootPart") else t4.value65(Character, Magnitude) or Character:FindFirstChild("HumanoidRootPart")
+
+                if v462 then
+                    if not (t4.value36 and not v33(v462, v.Player)) then
+                        local v463, v464 = v39(v462.Position)
+
+                        if v464 then
+                            local Magnitude3 = (v463 - v441).Magnitude
+
+                            if not (Magnitude3 > t4.value38) then
+                                local priorityMetric
+                                local betterTarget = false
+
+                                if t4.value110 == "Health" then
+                                    local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+                                    if Humanoid and Humanoid.Health > 0 then
+                                        priorityMetric = Humanoid.Health
+                                        if priorityMetric < v443 then
+                                            betterTarget = true
+                                        elseif priorityMetric == v443 and v444 and v444.Position then
+                                            local oldScreenPos, oldOnScreen = v39(v444.Position)
+                                            if oldOnScreen then
+                                                betterTarget = Magnitude3 < (oldScreenPos - v441).Magnitude
+                                            else
+                                                betterTarget = true
+                                            end
+                                        end
+                                    end
+                                else
+                                    priorityMetric = Magnitude3
+                                    betterTarget = priorityMetric < v443
+                                end
+
+                                if betterTarget then
+                                    v442 = v
+                                    v443 = priorityMetric
+                                    v444 = v462
+                                end
+                            end
+                        end
+                    end
+                end
+            end
+        end
+        if v442 then
+            t4.value50 = v442.Player
+            t4.value51 = v444
+            p32[1] = v446
+
+            return v442, v444
+        end
+        t4.value50 = nil
+        t4.value51 = nil
+
+        return nil, nil
+    end
+end)(t2[13], t2[3])
+
+t2[4][1] = v40
+local v41 = (function(p33, p34)
+    return function()
+        local v466 = t4.value10()
+
+        if v466 - t4.value48 < p33[1] then
+            return t4.value46, t4.value47
+        end
+
+        t4.value48 = v466
+
+        if not t4.value64() then
+            t4.value46 = nil
+            t4.value47 = nil
+
+            return nil, nil
+        end
+
+        local v467, v468 = p34[1]()
+
+        if v467 and v467.Character and v467.Character.Parent and v468 and v468.Parent == v467.Character then
+            local Humanoid = v467.Character:FindFirstChildOfClass("Humanoid")
+            if not Humanoid or Humanoid.Health <= 0 then
+                v467, v468 = nil, nil
+            end
+        else
+            v467, v468 = nil, nil
+        end
+
+        if v467 then
+            t4.value46 = v467.Player
+            t4.value47 = v468
+
+            if v468 then
+                t4.value53 = v468.Position
+            end
+
+            return t4.value46, t4.value47
+        end
+
+        t4.value46 = nil
+        t4.value47 = nil
+
+        return nil, nil
+    end
+end)(t2[8], t2[4])
+
+function t4.value66()
+    if t4.value43 then
+        return
+    end
+
+    t4.value44 = hookfunction(Ray.new, function(p35, p36)
+        local _checkcaller = checkcaller
+
+        if _checkcaller then
+            _checkcaller = checkcaller()
+        end
+
+        if _checkcaller then
+            return t4.value44(p35, p36)
+        end
+
+        if t4.value32 then
+            local v472, v473 = v41()
+
+            t4.value45 = v472
+
+            local v474 = t4.value64()
+
+            if v474 then
+                v474 = v472 and v473
+            end
+
+            if v474 then
+                local v475 = false
+                local Position = v473.Position
+
+                Vector3.new(0, 0, 0)
+
+                if v472.Character then
+                    local HumanoidRootPart = v472.Character:FindFirstChild("HumanoidRootPart")
+
+                    if HumanoidRootPart then
+                        local _ = HumanoidRootPart.Velocity
+
+                        Position = HumanoidRootPart.Position
+
+                        local Magnitude = (p35 - HumanoidRootPart.Position).Magnitude
+                        local Magnitude4 = HumanoidRootPart.Velocity.Magnitude
+
+                        if t4.value41 then
+                            local n4 = 0
+
+                            if Magnitude <= 50 then
+                                n4 = 4
+                            elseif Magnitude <= 150 then
+                                n4 = 10
+                            elseif Magnitude <= 200 then
+                                n4 = 15
+                            elseif Magnitude <= 250 then
+                                n4 = 20
+                            elseif Magnitude <= 400 then
+                                n4 = 30
+                            elseif Magnitude <= 500 then
+                                n4 = 40
+                            elseif Magnitude <= 1000 then
+                                n4 = 95
+                            end
+
+                            if n4 >= t4.value13(1, 100) then
+                                v475 = true
+                            end
+                        end
+
+                        if not v475 and Magnitude4 > 0.5 then
+                            t4.value53 = Position
+                        end
+                    end
+                end
+
+                if not v475 then
+                    p36 = (Position - p35).Unit * p36.Magnitude
+                end
+            else
+                local v482 = t4.value64()
+
+                if v482 then
+                    v482 = not v472 and t4.value53
+                end
+
+                if v482 then
+                    p36 = (t4.value53 - p35).Unit * p36.Magnitude
+                end
+            end
+        else
+            t4.value45 = nil
+        end
+
+        return t4.value44(p35, p36)
+    end)
+    t4.value43 = true
+end
+t2[18][1] = function()
+    if t4.value43 then
+        hookfunction(Ray.new, t4.value44)
+        t4.value43 = false
+        t4.value44 = nil
+    end
+end
+function t4.value67()
+    if t4.value49 then
+        t4.value49:Disconnect()
+        t4.value49 = nil
+    end
+
+    if not t4.value32 or t4.value33 then
+        return
+    end
+
+    t4.value49 = t4.value2.RenderStepped:Connect(function(dt)
+        if not t4.value32 or t4.value33 then
+            t4.value49:Disconnect()
+            t4.value49 = nil
+
+            return
+        end
+
+        local v484 = v38()
+        local v485, v486 = v41()
+
+        t4.value45 = v485
+
+        local v487 = v485
+
+        if v485 then
+            v487 = v486 and v484
+        end
+
+        if v487 then
+            local Position = v486.Position
+            local u489 = Position
+            if v485.Character then
+                local HumanoidRootPart = v485.Character:FindFirstChild("HumanoidRootPart")
+
+                if HumanoidRootPart then
+                    local Magnitude = (t4.value9.CFrame.Position - HumanoidRootPart.Position).Magnitude
+                    local Magnitude5 = HumanoidRootPart.Velocity.Magnitude
+
+                    if Magnitude5 > 0 then
+                        local v493 = Magnitude / t4.value42
+                        local v494 = t4.value58(Magnitude, Magnitude5)
+
+                        u489 = Position + HumanoidRootPart.Velocity * v493 * v494
+                    end
+                end
+            end
+            local Unit = (u489 - t4.value9.CFrame.Position).Unit
+            local cFrame = CFrame.new(t4.value9.CFrame.Position, t4.value9.CFrame.Position + Unit)
+            local v497 = math.atan(math.tan(math.rad(t4.value9.FieldOfView) / 2) * (t4.value40 - 0.5) * 2)
+            local v498 = cFrame * CFrame.Angles(v497, 0, 0)
+            if math.acos((math.clamp(t4.value9.CFrame.LookVector:Dot(v498.LookVector), -1, 1))) < 0.002 then
+                t4.value9.CFrame = v498
+            else
+                local v499 = math.clamp(1 - math.exp(-t4.value39 * 20 * dt), 0, 1)
+                local v500 = t4.value9.CFrame:Lerp(v498, v499)
+
+                t4.value9.CFrame = v500
+            end
+            pcall(function()
+                local Character = t4.value8.Character
+                local v633 = Character and Character:FindFirstChild("HumanoidRootPart")
+
+                if v633 then
+                    local vector3 = Vector3.new(u489.X, v633.Position.Y, u489.Z)
+
+                    v633.CFrame = CFrame.new(v633.Position, vector3)
+                end
+            end)
+            local v502, t8Result = v39(u489)
+            if t8Result then
+                local Magnitude = (t4.value9.CFrame.Position - u489).Magnitude
+
+                local targetName = v485.Name
+                local healthText = "血量: ?"
+                local Character = v485.Character
+                if Character then
+                    local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+                    if Humanoid then
+                        healthText = "血量: " .. t4.value14(Humanoid.Health + 0.5) .. "/" .. t4.value14(Humanoid.MaxHealth + 0.5)
+                    end
+                end
+
+                t4.value62(v502, Magnitude)
+                if t4.value61 and t4.value61.Visible then
+                    t4.value61.Text = targetName .. "  |  " .. healthText .. "\n距离: " .. t4.value14(Magnitude + 0.5) .. " studs"
+                    t4.value61.Position = UDim2.new(0, v502.X - 110, 0, v502.Y + 10)
+                end
+            else
+                t4.value62(nil)
+            end
+
+            return
+        end
+
+        t4.value62(nil)
+    end)
+end
+t4.value68 = nil
+local function v42()
+    if t4.value68 then
+        t4.value68:Disconnect()
+        t4.value68 = nil
+    end
+
+    if not t4.value32 then
+        return
+    end
+
+    t4.value68 = t4.value2.RenderStepped:Connect(function()
+        if not t4.value32 then
+            t4.value68:Disconnect()
+            t4.value68 = nil
+            t4.value62(nil)
+
+            return
+        end
+
+        local v504, v505 = v41()
+
+        t4.value45 = v504
+
+        if v504 and v505 then
+            local v506, v507 = v39(v505.Position)
+
+            if v507 then
+                local Magnitude = (t4.value9.CFrame.Position - v505.Position).Magnitude
+
+                local targetName = v504.Name
+                local healthText = "血量: ?"
+                local Character = v504.Character
+                if Character then
+                    local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+                    if Humanoid then
+                        healthText = "血量: " .. t4.value14(Humanoid.Health + 0.5) .. "/" .. t4.value14(Humanoid.MaxHealth + 0.5)
+                    end
+                end
+
+                t4.value62(v506, Magnitude)
+                if t4.value61 and t4.value61.Visible then
+                    t4.value61.Text = targetName .. "  |  " .. healthText .. "\n距离: " .. t4.value14(Magnitude + 0.5) .. " studs"
+                    t4.value61.Position = UDim2.new(0, v506.X - 110, 0, v506.Y + 10)
+                end
+
+                return
+            end
+
+            t4.value62(nil)
+
+            return
+        end
+
+        t4.value62(nil)
+    end)
+end
+local v43 = (function(p37)
+    return function(p38)
+        t4.value32 = p38
+
+        if not p38 then
+            t4.value45 = nil
+            t4.value46 = nil
+            t4.value47 = nil
+            t4.value50 = nil
+            t4.value51 = nil
+
+            if t4.value49 then
+                t4.value49:Disconnect()
+                t4.value49 = nil
+            end
+
+            if t4.value68 then
+                t4.value68:Disconnect()
+                t4.value68 = nil
+            end
+
+            t4.value62(nil)
+            p37[1]()
+
+            return
+        end
+
+        if not t4.value43 then
+            t4.value66()
+        end
+
+        if not t4.value33 then
+            t4.value67()
+        end
+
+        v42()
+    end
+end)(t2[18])
+
+local function v44(p39)
+    t4.value33 = p39
+
+    if t4.value32 then
+        if t4.value49 then
+            t4.value49:Disconnect()
+            t4.value49 = nil
+        end
+
+        if not t4.value33 then
+            t4.value67()
+        end
+
+        if t4.value68 then
+            t4.value68:Disconnect()
+            t4.value68 = nil
+        end
+
+        v42()
+    end
+end
+t4.value69 = false
+t4.value70 = true
+t4.value71 = true
+t4.value72 = "Head"
+t4.value73 = 150
+t4.value74 = "Near"
+t4.value75 = false
+t4.value76 = nil
+t4.value77 = nil
+t4.value78 = nil
+t4.value79 = nil
+t4.value80 = nil
+t4.value81 = 0
+t4.value82 = 0
+t4.value83 = false
+t4.value84 = nil
+t4.value85 = nil
+local function v45(p40, p41)
+    local v215 = not p40
+
+    if not v215 then
+        v215 = not p40.Character
+    end
+
+    if v215 then
+        return nil
+    end
+
+    local Head = p40.Character:FindFirstChild("Head")
+    local HumanoidRootPart = p40.Character:FindFirstChild("HumanoidRootPart")
+
+    if p41 == "Head" then
+        return Head or HumanoidRootPart
+    end
+
+    if p41 == "HumanoidRootPart" then
+        return HumanoidRootPart or Head
+    end
+
+    return t4.value65(p40.Character)
+end
+t4.value86 = (function(p42, p43)
+    return function()
+        if t4.value74 == "Near" then
+            return p42[1](t4.value70, t4.value71)
+        end
+
+        return p43[1](t4.value70, t4.value71, 1500)
+    end
+end)(t2[6], t2[10])
+
+local function v46()
+    local v220 = t4.value86()
+
+    if not v220 then
+        return false
+    end
+
+    local v221 = v45(v220, t4.value72)
+
+    if not v221 then
+        return false
+    end
+
+    if (v221.Position - t4.value8.Character.HumanoidRootPart.Position).Magnitude > t4.value73 then
+        return false
+    end
+
+    local v222 = v34()
+
+    if not v222 then
+        return false
+    end
+
+    local t9 = {
+		v221,
+		v221.Position,
+		v222,
+		"Bullet"
+	}
+
+    pcall(function()
+        t4.value5.Requests.RequestDamage:FireServer(unpack(t9))
+    end)
+
+    return true
+end
+t2[12][1] = function()
+    if t4.value77 then
+        t4.value77:Destroy()
+    end
+
+    t4.value77 = Instance.new("ScreenGui", t4.value8.PlayerGui)
+    t4.value77.ResetOnSpawn = false
+
+    local Frame = Instance.new("Frame", t4.value77)
+
+    Frame.Name = "MainFrame"
+    Frame.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+    Frame.BackgroundTransparency = 0.7
+    Frame.BorderSizePixel = 1
+    Frame.BorderColor3 = Color3.fromRGB(100, 100, 100)
+    Frame.Position = UDim2.new(0.85, 0, 0.1, 0)
+    Frame.Size = UDim2.new(0, 120, 0, 60)
+    Frame.Active = true
+    Frame.Draggable = not t4.value75
+    t4.value84 = Frame
+    Instance.new("UICorner", Frame).CornerRadius = UDim.new(0, 8)
+
+    local TextButton = Instance.new("TextButton", Frame)
+
+    TextButton.Name = "ShootButton"
+    TextButton.Text = t4.value19.Shoot
+    TextButton.Position = UDim2.new(0.1, 0, 0.1, 0)
+    TextButton.Size = UDim2.new(0.8, 0, 0.4, 0)
+    TextButton.Font = Enum.Font.GothamBold
+    TextButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+    TextButton.BackgroundColor3 = Color3.fromRGB(255, 60, 60)
+    TextButton.BackgroundTransparency = 0.2
+    TextButton.TextScaled = true
+    Instance.new("UICorner", TextButton).CornerRadius = UDim.new(0, 6)
+    t4.value80 = TextButton
+
+    local TextLabel = Instance.new("TextLabel", Frame)
+
+    TextLabel.Name = "TargetLabel"
+    TextLabel.Text = t4.value19.Target .. ": " .. t4.value19.NoTarget
+    TextLabel.BackgroundTransparency = 1
+    TextLabel.Position = UDim2.new(0.05, 0, 0.55, 0)
+    TextLabel.Size = UDim2.new(0.9, 0, 0.2, 0)
+    TextLabel.Font = Enum.Font.Gotham
+    TextLabel.TextColor3 = Color3.fromRGB(200, 200, 200)
+    TextLabel.TextScaled = true
+    t4.value79 = TextLabel
+
+    local TextLabel2 = Instance.new("TextLabel", Frame)
+
+    TextLabel2.Name = "StatusLabel"
+    TextLabel2.Text = t4.value19.Ready
+    TextLabel2.BackgroundTransparency = 1
+    TextLabel2.Position = UDim2.new(0.05, 0, 0.75, 0)
+    TextLabel2.Size = UDim2.new(0.9, 0, 0.2, 0)
+    TextLabel2.Font = Enum.Font.Gotham
+    TextLabel2.TextColor3 = Color3.fromRGB(200, 200, 200)
+    TextLabel2.TextScaled = true
+    t4.value78 = TextLabel2
+    TextButton.MouseEnter:Connect(function()
+        TextButton.BackgroundColor3 = Color3.fromRGB(255, 100, 100)
+    end)
+    TextButton.MouseLeave:Connect(function()
+        TextButton.BackgroundColor3 = Color3.fromRGB(255, 60, 60)
+    end)
+    TextButton.MouseButton1Click:Connect(function()
+        if t4.value83 then
+            TextLabel2.Text = t4.value19.Cooldown
+            TextLabel2.TextColor3 = Color3.fromRGB(255, 150, 0)
+
+            return
+        end
+
+        local v510 = v34()
+
+        if not v510 then
+            TextLabel2.Text = t4.value19.NoWeapon
+            TextLabel2.TextColor3 = Color3.fromRGB(255, 100, 100)
+
+            return
+        end
+
+        t4.value82 = v35(v510.Name) or 7
+
+        if v46() then
+            t4.value81 = t4.value10()
+            t4.value83 = true
+            TextLabel2.Text = t4.value19.Success
+            TextLabel2.TextColor3 = Color3.fromRGB(0, 255, 0)
+
+            local v511 = t4.value86()
+
+            if v511 then
+                TextLabel.Text = t4.value19.Target .. ": " .. v511.Name
+                t4.value85 = v511
+
+                return
+            end
+        else
+            TextLabel2.Text = t4.value19.Error
+            TextLabel2.TextColor3 = Color3.fromRGB(255, 100, 100)
+        end
+    end)
+end
+function t4.value87()
+    if not t4.value77 then
+        return
+    end
+
+    if t4.value83 or not v34() then
+        t4.value85 = nil
+
+        if t4.value83 then
+            local v228 = t4.value10() - t4.value81
+            local v229 = t4.value82 - v228
+
+            if v229 > 0 then
+                t4.value80.Text = string.format("%.1f", v229)
+                t4.value80.BackgroundColor3 = Color3.fromRGB(100, 100, 100)
+
+                local Cooldown = t4.value19.Cooldown
+
+                t4.value78.Text = Cooldown
+                t4.value78.TextColor3 = Color3.fromRGB(255, 150, 0)
+
+                return
+            end
+
+            t4.value83 = false
+
+            local Shoot = t4.value19.Shoot
+
+            t4.value80.Text = Shoot
+            t4.value80.BackgroundColor3 = Color3.fromRGB(255, 60, 60)
+
+            local Ready = t4.value19.Ready
+
+            t4.value78.Text = Ready
+            t4.value78.TextColor3 = Color3.fromRGB(200, 200, 200)
+
+            return
+        end
+
+        local value19Target = t4.value19.Target
+        local v234 = ": " .. t4.value19.NoTarget
+
+        t4.value79.Text = value19Target .. v234
+        t4.value79.TextColor3 = Color3.fromRGB(255, 100, 100)
+
+        local NoWeapon = t4.value19.NoWeapon
+
+        t4.value78.Text = NoWeapon
+        t4.value78.TextColor3 = Color3.fromRGB(255, 100, 100)
+
+        local Shoot = t4.value19.Shoot
+
+        t4.value80.Text = Shoot
+        t4.value80.BackgroundColor3 = Color3.fromRGB(255, 60, 60)
+
+        return
+    end
+
+    local v237 = t4.value86()
+
+    t4.value85 = v237
+
+    if v237 then
+        local value19Target = t4.value19.Target
+        local v239 = ": " .. v237.Name
+
+        t4.value79.Text = value19Target .. v239
+        t4.value79.TextColor3 = Color3.fromRGB(0, 255, 0)
+
+        local Ready = t4.value19.Ready
+
+        t4.value78.Text = Ready
+        t4.value78.TextColor3 = Color3.fromRGB(200, 200, 200)
+
+        local Shoot = t4.value19.Shoot
+
+        t4.value80.Text = Shoot
+        t4.value80.BackgroundColor3 = Color3.fromRGB(255, 60, 60)
+
+        return
+    end
+
+    local value19Target = t4.value19.Target
+    local v243 = ": " .. t4.value19.NoTarget
+
+    t4.value79.Text = value19Target .. v243
+    t4.value79.TextColor3 = Color3.fromRGB(255, 100, 100)
+
+    local NoTarget = t4.value19.NoTarget
+
+    t4.value78.Text = NoTarget
+    t4.value78.TextColor3 = Color3.fromRGB(255, 100, 100)
+
+    local Shoot = t4.value19.Shoot
+
+    t4.value80.Text = Shoot
+    t4.value80.BackgroundColor3 = Color3.fromRGB(255, 60, 60)
+end
+t2[19] = { nil }
+
+local v47 = (function(p44)
+    return function(p45)
+        t4.value69 = p45
+
+        if p45 then
+            p44[1]()
+
+            if t4.value76 then
+                t4.value76:Disconnect()
+            end
+
+            t4.value76 = t4.value2.RenderStepped:Connect(function()
+                if not t4.value69 then
+                    return
+                end
+
+                t4.value87()
+            end)
+
+            return
+        end
+
+        if t4.value77 then
+            t4.value77:Destroy()
+            t4.value77 = nil
+        end
+
+        if t4.value76 then
+            t4.value76:Disconnect()
+            t4.value76 = nil
+        end
+
+        t4.value84 = nil
+        t4.value85 = nil
+    end
+end)(t2[12])
+
+t4.value88 = false
+t4.value89 = false
+t4.value90 = false
+t4.value94 = true
+t2[20] = { nil }
+t4.value91 = {}
+local function v48(p46)
+    if p46 == t4.value45 then
+        return Color3.fromRGB(0, 255, 0)
+    end
+
+    -- 指定玩家特殊ESP：按用户名/显示名匹配，并使用醒目的金色
+    if t4.value96 and t4.value135 and t4.value135 ~= "" and p46 then
+        local specialName = tostring(t4.value135):lower()
+        if tostring(p46.Name):lower() == specialName or tostring(p46.DisplayName):lower() == specialName then
+            return Color3.fromRGB(t4.value136 or 255, t4.value137 or 170, t4.value138 or 0)
+        end
+    end
+
+    if t4.value69 and p46 == t4.value85 then
+        local v248 = t4.value8.Character and t4.value8.Character:FindFirstChild("HumanoidRootPart")
+        local v249 = p46.Character and p46.Character:FindFirstChild("HumanoidRootPart")
+
+        if v248 and v249 and (v248.Position - v249.Position).Magnitude <= t4.value73 then
+            return Color3.fromRGB(128, 0, 255)
+        end
+    end
+
+    local Team = p46.Team
+
+    if Team and Team.TeamColor then
+        return Team.TeamColor.Color
+    end
+
+    return Color3.fromRGB(255, 255, 255)
+end
+t2[11][1] = function(p47, p48)
+    local Team = p47.Team
+    local Team2 = p48.Team
+
+    if Team then
+        Team = Team2 and Team == Team2
+    end
+
+    if Team then
+        return true
+    end
+
+    return false
+end
+local v49 = (function(p49)
+    return function(p50)
+        if p50 == t4.value8 then
+            return false
+        end
+
+        if not t4.value88 then
+            return false
+        end
+
+        if not t4.value89 then
+            return true
+        end
+
+        return not p49[1](p50, t4.value8)
+    end
+end)(t2[11])
+
+t2[20][1] = v49
+local function v50(p51)
+    local UpperTorso = p51:FindFirstChild("UpperTorso")
+
+    if not UpperTorso then
+        UpperTorso = p51:FindFirstChild("Torso") or p51:FindFirstChild("HumanoidRootPart")
+    end
+
+    return UpperTorso
+end
+local function v51(p52)
+    if not p52:IsA("BasePart") then
+        return false
+    end
+
+    local p52Parent = p52.Parent
+
+    while p52Parent do
+        if p52Parent:IsA("Accessory") or p52Parent:IsA("Tool") then
+            return false
+        end
+
+        p52Parent = p52Parent.Parent
+    end
+
+    for _, v in ipairs({
+		"HumanoidRootPart",
+		"Head",
+		"Left Arm",
+		"Right Arm",
+		"Left Leg",
+		"Right Leg"
+	}) do
+        if v == p52.Name then
+            return true
+        end
+    end
+
+    return false
+end
+t2[17][1] = function(p53, p54)
+    local BoxHandleAdornment = Instance.new("BoxHandleAdornment")
+
+    BoxHandleAdornment.Size = p53.Size * 1.01
+    BoxHandleAdornment.AlwaysOnTop = true
+    BoxHandleAdornment.ZIndex = 5
+    BoxHandleAdornment.Transparency = 0.7
+    BoxHandleAdornment.Color3 = p54
+    BoxHandleAdornment.Adornee = p53
+    BoxHandleAdornment.Parent = t4.value7
+
+    return BoxHandleAdornment
+end
+t4.value92 = (function(p55, p56)
+    return function(p57)
+        if not p55[1](p57) then
+            return
+        end
+
+        local Character = p57.Character
+
+        if not Character then
+            return
+        end
+
+        local t10 = {
+			boxes = {}
+		}
+
+        t4.value91[p57] = t10
+
+        if not t4.value90 then
+            local GetDescendants = Character.GetDescendants
+
+            for _, v in ipairs(GetDescendants(Character)) do
+                if v51(v) and v:IsA("BasePart") then
+                    local v520 = p56[1](v, v48(p57))
+
+                    table.insert(t10.boxes, v520)
+                end
+            end
+        end
+
+        local v521 = v50(Character)
+
+        if v521 then
+            local BillboardGui = Instance.new("BillboardGui")
+
+            BillboardGui.Size = UDim2.new(0, 6, 0, 6)
+            BillboardGui.Adornee = v521
+            BillboardGui.AlwaysOnTop = true
+            BillboardGui.Parent = t4.value7
+
+            local Frame = Instance.new("Frame", BillboardGui)
+
+            Frame.Size = UDim2.new(1, 0, 1, 0)
+            Frame.BackgroundColor3 = v48(p57)
+            Frame.BorderSizePixel = 0
+            Instance.new("UICorner", Frame).CornerRadius = UDim.new(1, 0)
+
+            local UIStroke = Instance.new("UIStroke", Frame)
+
+            UIStroke.Color = Color3.fromRGB(0, 0, 0)
+            UIStroke.Thickness = 1.5
+            UIStroke.Transparency = 0
+            t10.dotGui = BillboardGui
+            t10.dot = Frame
+            t10.stroke = UIStroke
+            t10.chest = v521
+
+            -- Health bar / health text for ESP
+            if t4.value94 then
+                local HealthGui = Instance.new("BillboardGui")
+                HealthGui.Name = "ESPHealth"
+                HealthGui.Size = UDim2.new(0, 80, 0, 20)
+                HealthGui.StudsOffset = Vector3.new(-2.5, 0, 0)
+                HealthGui.Adornee = v521
+                HealthGui.AlwaysOnTop = true
+                HealthGui.Parent = t4.value7
+
+                local HealthText = Instance.new("TextLabel")
+                HealthText.BackgroundTransparency = 1
+                HealthText.Position = UDim2.new(0, 0, 0, 0)
+                HealthText.Size = UDim2.new(1, 0, 1, 0)
+                HealthText.Font = Enum.Font.SourceSansBold
+                HealthText.TextSize = 14
+                HealthText.TextColor3 = Color3.fromRGB(255, 255, 255)
+                HealthText.TextStrokeTransparency = 0.2
+                HealthText.TextXAlignment = Enum.TextXAlignment.Center
+                HealthText.TextYAlignment = Enum.TextYAlignment.Center
+                HealthText.Parent = HealthGui
+
+                t10.healthGui = HealthGui
+                t10.healthText = HealthText
+            end
+        end
+    end
+end)(t2[20], t2[17])
+
+local function v52(p58)
+    local v268 = t4.value91[p58]
+
+    if v268 then
+        for _, v in ipairs(v268.boxes) do
+            v:Destroy()
+        end
+
+        if v268.dotGui then
+            v268.dotGui:Destroy()
+        end
+
+        if v268.healthGui then
+            v268.healthGui:Destroy()
+        end
+
+        t4.value91[p58] = nil
+    end
+end
+local v53 = (function(p59)
+    return function()
+        for k in pairs(t4.value91) do
+            v52(k)
+        end
+
+        if t4.value88 then
+            for _, player in ipairs(t4.value1:GetPlayers()) do
+                if p59[1](player) then
+                    t4.value92(player)
+                end
+            end
+        end
+    end
+end)(t2[20])
+
+t4.value93 = nil
+local v54 = (function(p60)
+    return function()
+        if t4.value93 then
+            task.cancel(t4.value93)
+        end
+
+        t4.value93 = task.spawn(((function(p61)
+            return function()
+                while true do
+                    task.wait(2)
+
+                    if t4.value88 then
+                        for _, player in ipairs(t4.value1:GetPlayers()) do
+                            if p61[1](player) and not t4.value91[player] then
+                                t4.value92(player)
+                            end
+                        end
+                    end
+                end
+            end
+        end)(p60)))
+    end
+end)(t2[20])
+local v55 = (function(p62)
+    return function()
+        if not t4.value88 then
+            return
+        end
+
+        for k, _ in pairs(t4.value91) do
+            local v530 = k
+
+            if not v530 or not v530.Character then
+                v52(v530)
+            else
+                local Humanoid = v530.Character:FindFirstChildOfClass("Humanoid")
+
+                if not Humanoid or Humanoid.Health <= 0 then
+                    v52(v530)
+                elseif not p62[1](v530) then
+                    v52(v530)
+                end
+            end
+        end
+
+        for k, v in pairs(t4.value91) do
+            local chest = v.chest
+            local v535 = k
+
+            if chest then
+                chest = v.dotGui
+            end
+
+            if chest then
+                local v536 = 5.5 + (t4.value9.CFrame.Position - v.chest.Position).Magnitude / 10000 * 0.003
+                local v537 = t4.value12(v536, 5.5, 6)
+
+                v.dotGui.Size = UDim2.new(0, v537, 0, v537)
+
+                if v.dot then
+                    v.dot.BackgroundColor3 = v48(v535)
+                end
+
+                if v.healthFill or v.healthText then
+                    local character = v535.Character
+                    local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+                    if humanoid then
+                        local maxHealth = math.max(humanoid.MaxHealth, 1)
+                        local health = t4.value12(humanoid.Health, 0, maxHealth)
+                        local ratio = health / maxHealth
+
+                        if v.healthText then
+                            -- Keep the health number away from the silent-aim target indicator/distance prompt.
+                            -- Normal players stay beside the character; the currently selected silent-aim target
+                            -- gets a higher offset so the health number cannot cover the target prompt.
+                            if v535 == t4.value85 then
+                                v.healthGui.StudsOffset = Vector3.new(-2.5, 2.2, 0)
+                            else
+                                v.healthGui.StudsOffset = Vector3.new(-2.5, 0, 0)
+                            end
+
+                            v.healthText.Text = tostring(math.floor(health + 0.5))
+                            v.healthText.TextColor3 = Color3.new(1 - ratio, ratio, 0)
+                        end
+                    end
+                end
+
+                if v.boxes then
+                    for _, v4 in ipairs(v.boxes) do
+                        if v4 then
+                            v4.Color3 = v48(v535)
+                        end
+                    end
+                end
+            end
+        end
+    end
+end)(t2[20])
+local RenderStepped = t4.value2.RenderStepped
+t2[21] = { nil }
+t2[22] = { nil }
+RenderStepped:Connect(v55)
+t2[23] = { nil }
+t2[23][1] = false
+t2[22][1] = 7
+t4.value94 = 0.6
+t4.value135 = "" -- 指定玩家特殊ESP名称
+t4.value136 = 255 -- 特殊ESP R
+t4.value137 = 170 -- 特殊ESP G
+t4.value138 = 0 -- 特殊ESP B
+t4.value96 = 0
+t4.value97 = 0
+t2[21][1] = function()
+    if not t4.value8.Character then
+        return nil
+    end
+
+    for _, child in ipairs(t4.value8.Character:GetChildren()) do
+        if child:FindFirstChild("ToolName") then
+            return child.ToolName.Value
+        end
+    end
+
+    return nil
+end
+t4.value98 = (function(p63)
+    return function()
+        if not t4.value8.Character or not t4.value8.Character:FindFirstChild("HumanoidRootPart") then
+            return nil
+        end
+        local HumanoidRootPartPosition = t4.value8.Character.HumanoidRootPart.Position
+        local t11
+        local v542 = p63[1] + 1
+        for _, player in ipairs(t4.value1:GetPlayers()) do
+            if player ~= t4.value8 and player.Character then
+                local Team = t4.value8.Team
+
+                if Team then
+                    Team = player.Team and t4.value8.Team == player.Team
+                end
+
+                if not Team then
+                    local Humanoid = player.Character:FindFirstChild("Humanoid")
+                    local HumanoidRootPart = player.Character:FindFirstChild("HumanoidRootPart")
+
+                    if Humanoid then
+                        Humanoid = Humanoid.Health > 0 and HumanoidRootPart
+                    end
+
+                    if Humanoid then
+                        local Magnitude = (HumanoidRootPart.Position - HumanoidRootPartPosition).Magnitude
+
+                        if Magnitude <= p63[1] and Magnitude < v542 then
+                            local Character = player.Character
+
+                            v542 = Magnitude
+                            t11 = {
+								Player = player,
+								Character = Character,
+								RootPart = HumanoidRootPart
+							}
+                        end
+                    end
+                end
+            end
+        end
+
+        return t11
+    end
+end)(t2[22])
+
+local v57 = (function(p64)
+    return function(p65)
+        if not p65 or not p65.Character then
+            return false
+        end
+
+        local v551 = p64[1]()
+
+        if not v551 or not t4.value8.Character:FindFirstChild(v551) then
+            return false
+        end
+
+        local v552 = p65.Character:FindFirstChild("HumanoidRootPart") or p65.Character:FindFirstChild("Torso")
+
+        if not v552 then
+            return false
+        end
+
+        return (pcall(function()
+            local Position = v552.Position
+            local v637 = t4.value8.Character[v551]
+            local RequestDamage = t4.value5.Requests.RequestDamage
+            local t12 = { unpack({
+				[1] = v552,
+				[2] = Position,
+				[3] = v637,
+				[4] = "Melee"
+			}) }
+
+            RequestDamage:FireServer(v2(t12))
+        end))
+    end
+end)(t2[21])
+local v58 = (function(p66)
+    return function()
+        if t4.value95 then
+            t4.value95:Disconnect()
+            t4.value95 = nil
+        end
+
+        t4.value95 = t4.value2.RenderStepped:Connect(((function(p67)
+            return function()
+                if not p67[1] then
+                    if t4.value95 then
+                        t4.value95:Disconnect()
+                        t4.value95 = nil
+                    end
+
+                    return
+                end
+
+                if not t4.value8.Character or not t4.value8.Character:FindFirstChild("HumanoidRootPart") then
+                    return
+                end
+
+                local v787 = t4.value11()
+
+                if v787 - t4.value97 < 0.1 then
+                    return
+                end
+
+                t4.value97 = v787
+
+                local v788 = t4.value98()
+
+                if v788 and v787 - t4.value96 >= t4.value94 and v57(v788) then
+                    t4.value96 = v787
+                end
+            end
+        end)(p66)))
+    end
+end)(t2[23])
+
+t2[19][1] = v58
+local v59 = (function(p68)
+    return function()
+        p68[1] = false
+
+        if t4.value95 then
+            t4.value95:Disconnect()
+            t4.value95 = nil
+        end
+    end
+end)(t2[23])
+
+t4.value99 = false
+t4.value100 = nil
+t2[24] = { nil }
+t4.value101 = nil
+t2[24][1] = 3
+t4.value102 = 3
+t4.value103 = 15
+local function v60()
+    local t13 = {}
+
+    for _, player in ipairs(t4.value1:GetPlayers()) do
+        local v283 = player ~= t4.value8
+
+        if v283 then
+            v283 = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
+        end
+
+        if v283 then
+            local Humanoid = player.Character:FindFirstChild("Humanoid")
+
+            if Humanoid and Humanoid.Health > 0 then
+                local Team = t4.value8.Team
+
+                if Team then
+                    Team = player.Team and t4.value8.Team == player.Team
+                end
+
+                if not Team then
+                    table.insert(t13, player)
+                end
+            end
+        end
+    end
+
+    return t13
+end
+local v61 = (function(p69)
+    return function(p70)
+        if not p70 or not p70.Character then
+            return
+        end
+
+        t4.value100 = p70
+        t4.value99 = true
+
+        if t4.value101 then
+            t4.value101:Disconnect()
+        end
+
+        t4.value101 = t4.value2.RenderStepped:Connect(((function(p71)
+            return function()
+                local v789 = not t4.value99
+
+                if not v789 then
+                    v789 = not t4.value100 or not t4.value100.Character
+                end
+
+                if v789 then
+                    t4.value99 = false
+
+                    if t4.value101 then
+                        t4.value101:Disconnect()
+                        t4.value101 = nil
+                    end
+
+                    return
+                end
+
+                if not t4.value8.Character then
+                    return
+                end
+
+                local HumanoidRootPart = t4.value8.Character:FindFirstChild("HumanoidRootPart")
+                local HumanoidRootPart2 = t4.value100.Character:FindFirstChild("HumanoidRootPart")
+
+                if not HumanoidRootPart or not HumanoidRootPart2 then
+                    return
+                end
+
+                local v792 = math.sin(tick() * t4.value103) * t4.value102
+                local v793 = HumanoidRootPart2.CFrame.LookVector * -p71[1]
+                local vector3 = Vector3.new(0, v792, 0)
+
+                HumanoidRootPart.CFrame = CFrame.new(HumanoidRootPart2.Position + v793 + vector3, HumanoidRootPart2.Position + vector3)
+            end
+        end)(p69)))
+    end
+end)(t2[24])
+
+local function v62()
+    t4.value99 = false
+    t4.value100 = nil
+
+    if t4.value101 then
+        t4.value101:Disconnect()
+        t4.value101 = nil
+    end
+end
+t4.value104 = nil
+t4.value105 = {}
+t2[14][1] = function(p72, p73)
+    local ok, result = pcall(function()
+        return require(t4.value5.ToolData[p72])
+    end)
+
+    if ok then
+        ok = result and result.Properties
+    end
+
+    if ok then
+        if not t4.value105[p72] then
+            t4.value105[p72] = {
+				ReloadWalkSpeed = result.Properties.ReloadWalkSpeed,
+				PresentWalkSpeed = result.Properties.PresentWalkSpeed,
+				MakeReadyWalkSpeed = result.Properties.MakeReadyWalkSpeed
+			}
+        end
+
+        result.Properties.ReloadWalkSpeed = p73
+        result.Properties.PresentWalkSpeed = p73
+        result.Properties.MakeReadyWalkSpeed = p73
+    end
+end
+t2[7][1] = function(p74)
+    if t4.value105[p74] then
+        local ok, result = pcall(function()
+            return require(t4.value5.ToolData[p74])
+        end)
+
+        if ok then
+            ok = result and result.Properties
+        end
+
+        if ok then
+            result.Properties.ReloadWalkSpeed = t4.value105[p74].ReloadWalkSpeed
+            result.Properties.PresentWalkSpeed = t4.value105[p74].PresentWalkSpeed
+            result.Properties.MakeReadyWalkSpeed = t4.value105[p74].MakeReadyWalkSpeed
+        end
+    end
+end
+local v63 = (function(p75, p76)
+    return function(p77)
+        local t14 = {
+			"Musket",
+			"Musketoon",
+			"Rifle",
+			"SkirMusket",
+			"OfficerPistol",
+			"CavalryPistol"
+		}
+
+        if p77 then
+            for _, v in ipairs(t14) do
+                p75[1](v, 16)
+            end
+
+            return
+        end
+
+        for _, v in ipairs(t14) do
+            p76[1](v)
+        end
+    end
+end)(t2[14], t2[7])
+
+t4.value106 = false
+t4.value107 = 0.6
+-- 抬枪加速：开启后，举枪动画自动复用加速换弹的速度机制。
+t4.value127 = false
+
+-- 专用于加速换弹的举枪动画检测。
+-- 只匹配 PresentReady，不加速开火后的 PresentFire。
+-- 不修改静默自瞄原本的 v37()。
+local function v140()
+    if not t4.value127 or not t4.value37 then
+        return false
+    end
+
+    local Character = t4.value8.Character
+    if not Character then
+        return false
+    end
+
+    local FirearmHandler = Character:FindFirstChild("FirearmHandler")
+    if FirearmHandler then
+        local ok, result = pcall(getsenv, FirearmHandler)
+        if ok and result then
+            local Stance = result.Stance
+            -- 仅 PresentReady 举枪动画使用举枪速度。
+            if Stance and string.match(Stance, "^PresentReady$") then
+                return true
+            end
+        end
+    end
+
+    return false
+end
+
+t2[25] = { nil }
+t4.value108 = nil
+t2[25][1] = function()
+    if t4.value108 then
+        t4.value108:Disconnect()
+    end
+
+    if not t4.value106 then
+        return
+    end
+
+    local function v300()
+        local v560 = t4.value8.Character and t4.value8.Character:FindFirstChild("FirearmHandler")
+
+        if v560 then
+            local v561 = getsenv(v560)
+
+            if v561 and v561.DetermineAnimationSpeedBuffCoefficient then
+                function v561.DetermineAnimationSpeedBuffCoefficient()
+                    -- 抬枪加速开启且检测到 PresentReady 时，直接复用加速换弹速度。
+                    if t4.value127 and v140() then
+                        return t4.value107
+                    end
+                    -- 加速换弹原有机制保持不变。
+                    return t4.value107
+                end
+            end
+        end
+    end
+
+    v300()
+    t4.value108 = t4.value2.RenderStepped:Connect(function()
+        if t4.value106 then
+            v300()
+        end
+    end)
+end
+local function v64()
+    local v301 = t4.value8.Character and t4.value8.Character:FindFirstChild("FirearmHandler")
+
+    if v301 then
+        local v302 = getsenv(v301)
+
+        if v302 and v302.DetermineAccuracyBuffCoefficient then
+            function v302.DetermineAccuracyBuffCoefficient()
+                return 0
+            end
+
+            t4.value26("来福级准度已启用", t4.value19.IncreasedAccuracy)
+        end
+    end
+end
+t4.value109 = false
+t2[26] = { nil }
+t4.value110 = 1
+local function v65()
+    if not t4.value109 then
+        return
+    end
+
+    local ok, result = pcall(function()
+        return require(t4.value5.ArtilleryData.FieldGun)
+    end)
+
+    if ok then
+        ok = result
+
+        if result then
+            ok = result.Properties
+        end
+    end
+
+    if ok then
+        result.Properties.TurnSpeed = t4.value110 / 1000
+        result.Properties.Shell = true
+    end
+
+    local ok2, result2 = pcall(function()
+        return require(t4.value5.ArtilleryData.Howitzer)
+    end)
+
+    if ok2 then
+        ok2 = result2
+
+        if result2 then
+            ok2 = result2.Properties
+        end
+    end
+
+    if ok2 then
+        result2.Properties.TurnSpeed = t4.value110 / 500
+        result2.Properties.Shell = true
+        result2.Properties.MaxInclineAngle = t4.value110
+    end
+end
+t4.value111 = false
+t4.value112 = 2
+t4.value113 = {}
+t4.value114 = nil
+function t4.value115(p78)
+    local Character = t4.value8.Character
+
+    if not Character then
+        return
+    end
+
+    local v309 = Character:FindFirstChild("MeleeWeaponHandler") or Character:FindFirstChild("CavalryMeleeWeaponHandler")
+
+    if not v309 or not v309:IsA("LocalScript") then
+        return
+    end
+
+    local ok, result = pcall(getsenv, v309)
+    local v312 = not ok
+
+    if not v312 then
+        v312 = not result
+    end
+
+    if v312 then
+        return
+    end
+
+    local ToolName = result.ToolName
+
+    if not ToolName then
+        return
+    end
+
+    local lib = require(t4.value5.ToolData[ToolName])
+
+    if not lib or not lib.Animations then
+        return
+    end
+
+    if p78 then
+        if not t4.value113[ToolName] then
+            t4.value113[ToolName] = {}
+
+            for k, v in pairs(lib.Animations) do
+                local v317 = k
+
+                t4.value113[ToolName][v317] = {}
+
+                for i, v6 in ipairs(v) do
+                    local v320 = i
+
+                    t4.value113[ToolName][v317][v320] = {}
+
+                    for i2, v8 in ipairs(v6) do
+                        local v323 = t4.value113[ToolName][v317][v320]
+                        local Duration = v8.Duration
+                        local Wait = v8.Wait
+
+                        v323[i2] = {
+							Duration = Duration,
+							Wait = Wait
+						}
+                    end
+                end
+            end
+        end
+
+        local _pairs = pairs
+
+        for v327, v328 in _pairs(lib.Animations) do
+            local v329 = v327
+            local v330 = t4.value15(v329, "Ready")
+
+            if not v330 then
+                v330 = t4.value15(v329, "Attack")
+
+                if not v330 then
+                    v330 = t4.value15(v329, "End")
+                end
+            end
+
+            if v330 then
+                _pairs = ipairs
+
+                for _, v332 in _pairs(v328) do
+                    _pairs = ipairs
+
+                    for _, v334 in _pairs(v332) do
+                        if v334.Duration then
+                            _pairs = "Duration"
+                            v334.Duration = v334.Duration / t4.value112
+                        end
+
+                        if v334.Wait then
+                            _pairs = "Wait"
+                            v334.Wait = v334.Wait / t4.value112
+                        end
+                    end
+                end
+            end
+        end
+
+        return
+    end
+
+    if t4.value113[ToolName] then
+        for k, v in pairs(lib.Animations) do
+            local v337 = k
+
+            if t4.value113[ToolName][v337] then
+                for i, v9 in ipairs(v) do
+                    local v340, v341, v342 = ipairs(v9)
+                    local v343 = i
+
+                    while true do
+                        local v344
+
+                        v342, v344 = v340(v341, v342)
+
+                        if not v342 then
+                            break
+                        end
+
+                        local v345 = t4.value113[ToolName][v337][v343] and t4.value113[ToolName][v337][v343][v342]
+
+                        if v345 then
+                            v344.Duration = v345.Duration
+                            v344.Wait = v345.Wait
+                        end
+                    end
+                end
+            end
+        end
+
+        t4.value113[ToolName] = nil
+    end
+end
+local function v66()
+    if t4.value114 then
+        task.cancel(t4.value114)
+        t4.value114 = nil
+    end
+
+    if not t4.value111 then
+        return
+    end
+
+    t4.value114 = task.spawn(function()
+        while t4.value111 do
+            task.wait(2)
+
+            if t4.value111 then
+                pcall(function()
+                    t4.value115(true)
+                end)
+            end
+        end
+    end)
+end
+local function v67()
+    if t4.value114 then
+        task.cancel(t4.value114)
+        t4.value114 = nil
+    end
+end
+t4.value116 = false
+t4.value117 = true
+t4.value118 = 1
+t4.value119 = 0.7
+t4.value120 = false
+t2[27] = { nil }
+t4.value121 = nil
+t4.value122 = {}
+local function v68()
+    local Character = t4.value8.Character
+
+    if not Character then
+        return false
+    end
+
+    return Character:FindFirstChild("MeleeWeaponHandler") ~= nil or Character:FindFirstChild("CavalryMeleeWeaponHandler") ~= nil
+end
+local function v69()
+    local t15 = {}
+    local _ipairs = ipairs
+    for _, v350 in _ipairs(t4.value1:GetPlayers()) do
+        if v350 ~= t4.value8 then
+            local value117 = t4.value117
+
+            if value117 then
+                value117 = v350.Team
+
+                if value117 then
+                    value117 = t4.value8.Team and v350.Team == t4.value8.Team
+                end
+            end
+
+            if not value117 and v350.Character then
+                _ipairs = v350.Character
+
+                local Humanoid = _ipairs:FindFirstChildOfClass("Humanoid")
+
+                if Humanoid and Humanoid.Health > 0 then
+                    local HumanoidRootPart = v350.Character:FindFirstChild("HumanoidRootPart")
+
+                    _ipairs = v350.Character
+
+                    local Head = _ipairs:FindFirstChild("Head")
+
+                    if HumanoidRootPart then
+                        table.insert(t15, {
+							Character = v350.Character,
+							RootPart = HumanoidRootPart,
+							Head = Head
+						})
+                    end
+                end
+            end
+        end
+    end
+
+    return t15
+end
+local function v70()
+    if t4.value121 then
+        t4.value121:Disconnect()
+    end
+
+    t4.value121 = t4.value2.Stepped:Connect(function()
+        if not t4.value116 then
+            return
+        end
+
+        if t4.value120 and not v68() then
+            for k, v in pairs(t4.value122) do
+                local v564 = k
+
+                if v564 and v564.Parent then
+                    v564.Size = v.Size
+                    v564.CanCollide = v.CanCollide
+                end
+            end
+
+            t4.value122 = {}
+
+            return
+        end
+
+        local v565 = v69()
+
+        for _, v in ipairs(v565) do
+            local Head = v.Head
+
+            if not Head then
+                Head = v.RootPart
+            end
+
+            if Head and Head:IsA("BasePart") then
+                if not t4.value122[Head] then
+                    local value122 = t4.value122
+                    local HeadSize = Head.Size
+                    local CanCollide = Head.CanCollide
+
+                    value122[Head] = {
+						Size = HeadSize,
+						CanCollide = CanCollide
+					}
+                end
+
+                local v572 = t4.value12(t4.value118, 1, 4)
+
+                Head.Size = t4.value122[Head].Size + Vector3.new(v572, v572, v572)
+                Head.CanCollide = false
+            end
+        end
+    end)
+end
+local function v71()
+    if t4.value121 then
+        t4.value121:Disconnect()
+        t4.value121 = nil
+    end
+
+    for k, v in pairs(t4.value122) do
+        local v357 = k
+
+        if v357 and v357.Parent then
+            v357.Size = v.Size
+            v357.CanCollide = v.CanCollide
+        end
+    end
+
+    t4.value122 = {}
+end
+t4.value123 = false
+t4.value124 = {}
+local function v72(p79)
+    local v359 = t4.value8.Character and t4.value8.Character:FindFirstChild("Drowning")
+
+    if not v359 then
+        v359 = t4.value8.PlayerGui:FindFirstChild("Drowning")
+    end
+
+    if v359 then
+        local v360 = getsenv(v359)
+
+        if v360 then
+            if p79 then
+                if not t4.value124.WalkSpeed then
+                    local DrownWalkSpeed = v360.DrownWalkSpeed
+
+                    t4.value124.WalkSpeed = DrownWalkSpeed
+                    t4.value124.Damage = v360.DrownDamage
+                end
+
+                v360.DrownWalkSpeed = 16
+                v360.DrownDamage = 0
+
+                return
+            end
+
+            if t4.value124.WalkSpeed then
+                v360.DrownWalkSpeed = t4.value124.WalkSpeed
+                v360.DrownDamage = t4.value124.Damage
+
+                return
+            end
+
+            v360.DrownWalkSpeed = 8
+            v360.DrownDamage = 25
+        end
+    end
+end
+t4.value125 = false
+t4.value126 = 50
+t4.value127 = nil
+t4.value128 = nil
+t2[28] = { nil }
+t2[26][1] = function()
+    local Character = t4.value8.Character
+
+    if not Character then
+        return
+    end
+
+    local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+    local v364 = not Humanoid
+    local HumanoidRootPart = Character:FindFirstChild("HumanoidRootPart")
+
+    if not v364 then
+        v364 = not HumanoidRootPart
+    end
+
+    if v364 then
+        return
+    end
+
+    local State = Humanoid:GetState()
+    local v367 = State == Enum.HumanoidStateType.Running
+
+    if not v367 then
+        v367 = State == Enum.HumanoidStateType.Landed or State == Enum.HumanoidStateType.Freefall
+    end
+
+    if v367 then
+        Humanoid:ChangeState(Enum.HumanoidStateType.Jumping)
+        task.delay(0, function()
+            HumanoidRootPart:ApplyImpulse(Vector3.new(0, t4.value126 - HumanoidRootPart.Velocity.Y, 0) * HumanoidRootPart.AssemblyMass)
+        end)
+    end
+end
+local v73 = (function(p80)
+    return function()
+        if t4.value127 then
+            t4.value127:Disconnect()
+        end
+
+        local TouchGui = t4.value8.PlayerGui:FindFirstChild("TouchGui")
+
+        if TouchGui then
+            local TouchControlFrame = TouchGui:FindFirstChild("TouchControlFrame")
+
+            if TouchControlFrame then
+                t4.value128 = TouchControlFrame:FindFirstChild("JumpButton")
+
+                if t4.value128 then
+                    t4.value128.Visible = true
+                end
+            end
+        end
+
+        t4.value127 = t4.value3.InputBegan:Connect(((function(p81)
+            return function(p82, _)
+                if p82.KeyCode == Enum.KeyCode.Space then
+                    if t4.value125 then
+                        p81[1]()
+                    end
+
+                    return
+                end
+
+                if p82.UserInputType == Enum.UserInputType.Touch and t4.value128 then
+                    local p82Position = p82.Position
+                    local AbsolutePosition = t4.value128.AbsolutePosition
+                    local AbsoluteSize = t4.value128.AbsoluteSize
+                    local v800 = p82Position.X >= AbsolutePosition.X
+
+                    if v800 then
+                        v800 = p82Position.X <= AbsolutePosition.X + AbsoluteSize.X
+
+                        if v800 then
+                            v800 = p82Position.Y >= AbsolutePosition.Y and p82Position.Y <= AbsolutePosition.Y + AbsoluteSize.Y
+                        end
+                    end
+
+                    if v800 and t4.value125 then
+                        p81[1]()
+                    end
+                end
+            end
+        end)(p80)))
+    end
+end)(t2[26])
+
+local function v74()
+    t4.value125 = false
+
+    if t4.value127 then
+        t4.value127:Disconnect()
+        t4.value127 = nil
+    end
+end
+t2[27][1] = false
+t4.value129 = nil
+local v75 = (function(p84)
+    return function(p85)
+        p84[1] = p85
+
+        if t4.value129 then
+            t4.value129:Disconnect()
+        end
+
+        if p85 then
+            t4.value129 = t4.value2.Stepped:Connect(((function(p86)
+                return function()
+                    if not p86[1] then
+                        return
+                    end
+
+                    local Character = t4.value8.Character
+
+                    if Character then
+                        local GetChildren = Character.GetChildren
+
+                        for _, v in ipairs(GetChildren(Character)) do
+                            if v:IsA("BasePart") then
+                                v.CanCollide = false
+                            end
+                        end
+                    end
+                end
+            end)(p84)))
+
+            return
+        end
+
+        t4.value129 = nil
+    end
+end)(t2[27])
+
+t4.value130 = false
+t4.value131 = 30
+t4.value132 = nil
+local function v76()
+    if t4.value132 then
+        t4.value132:Disconnect()
+    end
+
+    t4.value132 = t4.value2.PreSimulation:Connect(function()
+        if not t4.value130 then
+            return
+        end
+
+        local Character = t4.value8.Character
+
+        if not Character then
+            return
+        end
+
+        local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+        local HumanoidRootPart = Character:FindFirstChild("HumanoidRootPart")
+
+        if Humanoid and HumanoidRootPart then
+            local MoveDirection = Humanoid.MoveDirection
+
+            if MoveDirection.Magnitude > 0 then
+                HumanoidRootPart.Velocity = Vector3.new(MoveDirection.X * t4.value131, HumanoidRootPart.Velocity.Y, MoveDirection.Z * t4.value131)
+            end
+        end
+    end)
+end
+t2[28][1] = function()
+    if t4.value132 then
+        t4.value132:Disconnect()
+        t4.value132 = nil
+    end
+
+    local Character = t4.value8.Character
+
+    if Character then
+        local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+
+        if Humanoid then
+            Humanoid.WalkSpeed = 16
+        end
+    end
+end
+t4.value133 = false
+t4.value134 = nil
+local function v77()
+    if t4.value134 then
+        t4.value134:Disconnect()
+    end
+
+    t4.value134 = t4.value2.PreSimulation:Connect(function()
+        if not t4.value133 then
+            return
+        end
+
+        local Character = t4.value8.Character
+
+        if not Character then
+            return
+        end
+
+        local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+        local v582 = not Humanoid
+        local HumanoidRootPart = Character:FindFirstChild("HumanoidRootPart")
+
+        if not v582 then
+            v582 = not HumanoidRootPart
+        end
+
+        if v582 then
+            return
+        end
+
+        local raycastParams = RaycastParams.new()
+
+        raycastParams.FilterType = Enum.RaycastFilterType.Blacklist
+        raycastParams.FilterDescendantsInstances = { Character }
+
+        local raycastResult = t4.value4:Raycast(HumanoidRootPart.Position - Vector3.new(0, 3, 0), HumanoidRootPart.CFrame.LookVector * 2.5, raycastParams)
+
+        if raycastResult and raycastResult.Normal.Y == 0 then
+            Humanoid:ChangeState(Enum.HumanoidStateType.Climbing)
+            HumanoidRootPart.Velocity = Vector3.new(HumanoidRootPart.Velocity.X, 0, HumanoidRootPart.Velocity.Z) + Vector3.new(0, 30, 0)
+        end
+    end)
+end
+local function v78()
+    t4.value133 = false
+
+    if t4.value134 then
+        t4.value134:Disconnect()
+        t4.value134 = nil
+    end
+end
+t2[1][1] = function()
+    local t16 = {}
+    local u373 = true
+    local u374 = false
+    local Mouse = t4.value8:GetMouse()
+    local value2 = t4.value2
+    local value3 = t4.value3
+    local ScreenGui = Instance.new("ScreenGui", t4.value7)
+
+    ScreenGui.Name = "DoorsEnhancedUI"
+    ScreenGui.ResetOnSpawn = false
+
+    local n5 = 0
+    local font = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+    local font2 = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+    local font3 = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Medium, Enum.FontStyle.Normal)
+
+    value3.InputBegan:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseButton1 then
+            u374 = true
+        end
+    end)
+    value3.InputEnded:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseButton1 then
+            u374 = false
+        end
+    end)
+
+    function draggable(p87)
+        local IsA = p87.IsA
+        local u590 = p87
+        local v591 = IsA(p87, "TextButton")
+        if v591 then
+            v591 = p87.Parent
+
+            if v591 then
+                v591 = p87.Parent:IsA("Frame")
+
+                if v591 then
+                    v591 = p87.Parent.Parent and p87.Parent.Parent:IsA("Frame")
+                end
+            end
+        end
+        if v591 then
+            u590 = p87.Parent.Parent
+        end
+        local u592 = false
+        local inputPosition
+        local Position
+        local u595
+        local function v596()
+            u592 = false
+
+            if u595 then
+                u595:Disconnect()
+                u595 = nil
+            end
+        end
+        p87.InputBegan:Connect(function(input)
+            if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+                u592 = true
+                inputPosition = input.Position
+                Position = u590.Position
+
+                if not u595 then
+                    u595 = value3.InputChanged:Connect(function(input2)
+                        local v806 = u592
+
+                        if v806 then
+                            v806 = input2.UserInputType == Enum.UserInputType.MouseMovement or input2.UserInputType == Enum.UserInputType.Touch
+                        end
+
+                        if v806 then
+                            local v807 = input2.Position - inputPosition
+
+                            u590.Position = UDim2.new(Position.X.Scale, Position.X.Offset + v807.X, Position.Y.Scale, Position.Y.Offset + v807.Y)
+                        end
+                    end)
+                end
+            end
+        end)
+        p87.InputEnded:Connect(function(input)
+            if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+                v596()
+            end
+        end)
+        value3.InputEnded:Connect(function(input)
+            if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+                v596()
+            end
+        end)
+    end
+    function hovercolor(p88, p89, p90, p91, p92)
+        local u602 = false
+        local u603 = false
+
+        p88.MouseEnter:Connect(function()
+            u602 = true
+        end)
+        p88.MouseLeave:Connect(function()
+            u602 = false
+        end)
+        p88.MouseButton1Down:Connect(function()
+            u603 = true
+        end)
+        p88.MouseButton1Up:Connect(function()
+            u603 = false
+        end)
+
+        local v604 = p92
+
+        if p92 then
+            v604 = typeof(p92) == "table" and #p92 > 0
+        end
+
+        if v604 then
+            for _, v in pairs(p92) do
+                local v607 = v
+
+                p88.Changed:Connect(function()
+                    v607.BackgroundColor3 = p88.BackgroundColor3
+                end)
+            end
+        end
+
+        value2.RenderStepped:Connect(function()
+            if u602 then
+                if u603 then
+                    p88.BackgroundColor3 = p91
+
+                    return
+                end
+
+                p88.BackgroundColor3 = p90
+
+                return
+            end
+
+            p88.BackgroundColor3 = p89
+        end)
+    end
+    function t16.window(p93, p94)
+        local u610 = true
+        local Frame = Instance.new("Frame", ScreenGui)
+        local uDim2
+
+        if p94 then
+            uDim2 = UDim2.new(0.5, -120, 0.02, 0)
+        else
+            uDim2 = UDim2.new(n5 * 0.085 + 0.016, 0, 0.009, 0)
+            n5 += 1
+        end
+
+        Frame.Position = uDim2
+        Frame.BackgroundColor3 = Color3.fromRGB(15, 15, 20)
+        Frame.BorderSizePixel = 0
+
+        if p94 then
+            Frame.Size = UDim2.new(0.08, 0, 0, 32)
+        else
+            Frame.Size = UDim2.new(0.08, 0, 0.0335, 0)
+        end
+
+        Frame.Visible = true
+        Frame.Active = true
+        Frame.Selectable = true
+
+        local Frame3 = Instance.new("Frame", Frame)
+
+        Frame3.BackgroundColor3 = Color3.fromRGB(55, 55, 60)
+        Frame3.Size = UDim2.new(1, 0, 0, 32)
+        Frame3.BorderSizePixel = 0
+
+        local TextButton = Instance.new("TextButton", Frame3)
+
+        TextButton.TextScaled = true
+        TextButton.Text = tostring(p93)
+        TextButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+        TextButton.Size = UDim2.new(1, 0, 1, 0)
+        TextButton.FontFace = font2
+        TextButton.BorderSizePixel = 0
+        TextButton.BackgroundTransparency = 1
+        TextButton.AutoButtonColor = true
+
+        local Frame4 = Instance.new("Frame", Frame)
+
+        Frame4.Name = "ContentFrame"
+        Frame4.BackgroundColor3 = Color3.fromRGB(15, 15, 20)
+        Frame4.Size = UDim2.new(1, 0, 0, 0)
+        Frame4.Position = UDim2.new(0, 0, 0, 32)
+        Frame4.BorderSizePixel = 0
+        Frame4.ClipsDescendants = false
+
+        local UIListLayout = Instance.new("UIListLayout", Frame4)
+
+        UIListLayout.HorizontalAlignment = "Center"
+        UIListLayout.Padding = UDim.new(0, 3)
+        UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+        Instance.new("UICorner", Frame)
+        Instance.new("UICorner", Frame3)
+        Instance.new("UICorner", Frame4)
+
+        local n6 = 0
+        local n7 = 0
+
+        Frame4.Size = UDim2.new(1, 0, 0, n7)
+        Frame.Size = UDim2.new(0.08, 0, 0, n7 + 32)
+        draggable(Frame)
+        draggable(TextButton)
+
+        return {
+			toggle = function(p95, p96, p97)
+            local u650 = p96 or false
+            local Frame5 = Instance.new("Frame", Frame4)
+
+            Frame5.LayoutOrder = n6 + 1
+            Frame5.Size = UDim2.new(0.96, 0, 0, 24)
+            Frame5.BorderSizePixel = 0
+            Frame5.BackgroundTransparency = 1
+
+            local TextButton3 = Instance.new("TextButton", Frame5)
+
+            TextButton3.LayoutOrder = 0
+            TextButton3.TextScaled = true
+            TextButton3.BackgroundColor3 = Color3.fromRGB(35, 35, 40)
+            TextButton3.Text = tostring(p95)
+            TextButton3.TextColor3 = u650 and Color3.new(0, 1, 0) or Color3.new(1, 0, 0)
+            TextButton3.Size = UDim2.new(1, 0, 1, 0)
+            TextButton3.FontFace = font
+            TextButton3.BorderSizePixel = 0
+            TextButton3.AutoButtonColor = false
+            hovercolor(TextButton3, Color3.fromRGB(35, 35, 40), Color3.fromRGB(45, 45, 50), Color3.fromRGB(25, 25, 30))
+            n6 += 1
+            n7 = n7 + 24 + 3
+            Frame4.Size = UDim2.new(1, 0, 0, n7)
+            Frame.Size = UDim2.new(0.08, 0, 0, n7 + 32)
+            Instance.new("UICorner", TextButton3).CornerRadius = UDim.new(0, 5)
+            TextButton3.MouseButton1Down:Connect(function()
+                u650 = not u650
+
+                local v808 = TextButton3
+                local v809 = u650 and Color3.new(0, 1, 0)
+
+                if not v809 then
+                    v809 = Color3.new(1, 0, 0)
+                end
+
+                v808.TextColor3 = v809
+                p97(u650)
+            end)
+
+            return {
+					set = function(p98)
+                u650 = p98
+
+                local v811 = TextButton3
+                local v812 = u650 and Color3.new(0, 1, 0)
+
+                if not v812 then
+                    v812 = Color3.new(1, 0, 0)
+                end
+
+                v811.TextColor3 = v812
+                p97(u650)
+            end
+				}
+        end,
+			slider = function(p99, p100, p101, p102, p103, p104, p105)
+            -- Numeric input: replaces the old slider while preserving min/max/step validation.
+            local Frame6 = Instance.new("Frame", Frame4)
+            Frame6.LayoutOrder = n6 + 1
+            Frame6.Size = UDim2.new(0.96, 0, 0, 29)
+            Frame6.BorderSizePixel = 0
+            Frame6.BackgroundTransparency = 1
+
+            local Frame7 = Instance.new("Frame", Frame6)
+            Frame7.BackgroundColor3 = Color3.fromRGB(35, 35, 40)
+            Frame7.Size = UDim2.new(1, 0, 1, 0)
+            Frame7.BorderSizePixel = 0
+            Instance.new("UICorner", Frame7).CornerRadius = UDim.new(0, 5)
+
+            local TextLabel = Instance.new("TextLabel", Frame7)
+            TextLabel.BackgroundTransparency = 1
+            TextLabel.Text = tostring(p99)
+            TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+            TextLabel.Size = UDim2.new(0.48, 0, 1, 0)
+            TextLabel.FontFace = font3
+            TextLabel.TextScaled = true
+            TextLabel.BorderSizePixel = 0
+
+            local TextBox = Instance.new("TextBox", Frame7)
+            TextBox.BackgroundColor3 = Color3.fromRGB(25, 25, 30)
+            TextBox.TextColor3 = Color3.fromRGB(255, 255, 255)
+            TextBox.PlaceholderColor3 = Color3.fromRGB(150, 150, 150)
+            TextBox.Text = tostring(p103)
+            TextBox.PlaceholderText = "输入数值"
+            TextBox.ClearTextOnFocus = false
+            TextBox.Size = UDim2.new(0.45, 0, 0.78, 0)
+            TextBox.Position = UDim2.new(0.52, 0, 0.11, 0)
+            TextBox.FontFace = font3
+            TextBox.TextScaled = true
+            TextBox.BorderSizePixel = 0
+            Instance.new("UICorner", TextBox).CornerRadius = UDim.new(0, 4)
+
+            local Hint = Instance.new("TextLabel", Frame7)
+            Hint.BackgroundTransparency = 1
+            Hint.Text = "[" .. tostring(p100) .. "~" .. tostring(p101) .. "]"
+            Hint.TextColor3 = Color3.fromRGB(150, 150, 150)
+            Hint.TextScaled = true
+            Hint.Size = UDim2.new(0.45, 0, 0.35, 0)
+            Hint.Position = UDim2.new(0.52, 0, 0.64, 0)
+            Hint.FontFace = font3
+            Hint.BorderSizePixel = 0
+
+            n6 += 1
+            n7 = n7 + 24 + 3 + 5
+            Frame4.Size = UDim2.new(1, 0, 0, n7)
+            Frame.Size = UDim2.new(0.08, 0, 0, n7 + 32)
+
+            local u666 = p103
+            local function normalize(v)
+                v = tonumber(v)
+                if not v then
+                    return u666
+                end
+                v = math.clamp(v, p100, p101)
+                if p102 and p102 > 0 then
+                    local base = p100
+                    v = base + math.floor((v - base) / p102 + 0.5) * p102
+                end
+                return t4.value14(v * 100) / 100
+            end
+
+            local function apply(v)
+                v = normalize(v)
+                u666 = v
+                TextBox.Text = tostring(v)
+                p104(v)
+            end
+
+            TextBox.FocusLost:Connect(function()
+                apply(TextBox.Text)
+            end)
+
+            TextBox:GetPropertyChangedSignal("Text"):Connect(function()
+                local raw = TextBox.Text
+                if raw ~= "" and not raw:match("^-?%d*%.?%d*$") then
+                    TextBox.Text = raw:gsub("[^%d%.%-]", "")
+                end
+            end)
+
+            apply(p103)
+
+            return {
+                get = function()
+                    return u666
+                end,
+                setvalue = function(p108)
+                    apply(p108)
+                end
+            }
+        end,
+			input = function(p109, p110, p111)
+            local FrameInput = Instance.new("Frame", Frame4)
+            FrameInput.LayoutOrder = n6 + 1
+            FrameInput.Size = UDim2.new(0.96, 0, 0, 29)
+            FrameInput.BorderSizePixel = 0
+            FrameInput.BackgroundTransparency = 1
+
+            local InputLabel = Instance.new("TextLabel", FrameInput)
+            InputLabel.BackgroundTransparency = 1
+            InputLabel.Text = tostring(p109)
+            InputLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+            InputLabel.Size = UDim2.new(0.48, 0, 1, 0)
+            InputLabel.FontFace = font3
+            InputLabel.TextScaled = true
+            InputLabel.BorderSizePixel = 0
+
+            local InputBox = Instance.new("TextBox", FrameInput)
+            InputBox.BackgroundColor3 = Color3.fromRGB(25, 25, 30)
+            InputBox.TextColor3 = Color3.fromRGB(255, 255, 255)
+            InputBox.PlaceholderColor3 = Color3.fromRGB(150, 150, 150)
+            InputBox.Text = tostring(p111 or "")
+            InputBox.PlaceholderText = "输入玩家名"
+            InputBox.ClearTextOnFocus = false
+            InputBox.Size = UDim2.new(0.45, 0, 0.78, 0)
+            InputBox.Position = UDim2.new(0.52, 0, 0.11, 0)
+            InputBox.FontFace = font3
+            InputBox.TextScaled = true
+            InputBox.BorderSizePixel = 0
+            Instance.new("UICorner", InputBox).CornerRadius = UDim.new(0, 4)
+
+            local value = tostring(p111 or "")
+            local function apply(v)
+                value = tostring(v or "")
+                InputBox.Text = value
+                if p110 then
+                    p110(value)
+                end
+            end
+
+            n6 += 1
+            n7 = n7 + 29 + 3
+            Frame4.Size = UDim2.new(1, 0, 0, n7)
+            Frame.Size = UDim2.new(0.08, 0, 0, n7 + 32)
+
+            InputBox.FocusLost:Connect(function()
+                apply(InputBox.Text)
+            end)
+
+            return {
+                get = function() return value end,
+                set = function(v) apply(v) end
+            }
+        end,
+			playerselect = function(p120, p121, p122)
+            local FrameSelect = Instance.new("Frame", Frame4)
+            FrameSelect.LayoutOrder = n6 + 1
+            FrameSelect.Size = UDim2.new(0.96, 0, 0, 32)
+            FrameSelect.BorderSizePixel = 0
+            FrameSelect.BackgroundTransparency = 1
+
+            local SelectButton = Instance.new("TextButton", FrameSelect)
+            SelectButton.BackgroundColor3 = Color3.fromRGB(25, 25, 30)
+            SelectButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+            SelectButton.Text = tostring(p122 or "未选择")
+            SelectButton.TextScaled = true
+            SelectButton.FontFace = font3
+            SelectButton.BorderSizePixel = 0
+            SelectButton.Size = UDim2.new(1, 0, 1, 0)
+            SelectButton.AutoButtonColor = false
+            Instance.new("UICorner", SelectButton).CornerRadius = UDim.new(0, 5)
+
+            local List = Instance.new("ScrollingFrame", FrameSelect)
+            List.Visible = false
+            FrameSelect.ZIndex = 50
+            SelectButton.ZIndex = 51
+            List.BackgroundColor3 = Color3.fromRGB(20, 20, 25)
+            List.BorderSizePixel = 0
+            List.Position = UDim2.new(0, 0, 1, 4)
+            List.Size = UDim2.new(1, 0, 0, 140)
+            List.CanvasSize = UDim2.new(0, 0, 0, 0)
+            List.ScrollBarThickness = 4
+            List.ZIndex = 52
+            Instance.new("UICorner", List).CornerRadius = UDim.new(0, 5)
+
+            local Layout = Instance.new("UIListLayout", List)
+            Layout.Padding = UDim.new(0, 2)
+
+            local value = tostring(p122 or "")
+            local connections = {}
+
+            local function clear()
+                for _, child in ipairs(List:GetChildren()) do
+                    if child:IsA("TextButton") then
+                        child:Destroy()
+                    end
+                end
+            end
+
+            local function refresh()
+                clear()
+                local players = t4.value1:GetPlayers()
+                table.sort(players, function(a, b)
+                    return tostring(a.DisplayName):lower() < tostring(b.DisplayName):lower()
+                end)
+                for _, plr in ipairs(players) do
+                    local item = Instance.new("TextButton", List)
+                    item.BackgroundColor3 = Color3.fromRGB(30, 30, 35)
+                    item.TextColor3 = Color3.fromRGB(255, 255, 255)
+                    item.BorderSizePixel = 0
+                    item.TextScaled = true
+                    item.FontFace = font3
+                    item.Size = UDim2.new(1, -6, 0, 28)
+                    item.ZIndex = 53
+                    item.Text = tostring(plr.DisplayName) .. " (" .. tostring(plr.Name) .. ")"
+                    item.MouseButton1Click:Connect(function()
+                        value = tostring(plr.Name)
+                        SelectButton.Text = tostring(plr.DisplayName) .. " (" .. tostring(plr.Name) .. ")"
+                        List.Visible = false
+                        if p121 then p121(value, plr) end
+                    end)
+                end
+                List.CanvasSize = UDim2.new(0, 0, 0, #players * 30 + 4)
+            end
+
+            SelectButton.MouseButton1Click:Connect(function()
+                List.Visible = not List.Visible
+                if List.Visible then refresh() end
+            end)
+
+            table.insert(connections, t4.value1.PlayerAdded:Connect(function()
+                if List.Visible then refresh() end
+            end))
+            table.insert(connections, t4.value1.PlayerRemoving:Connect(function(plr)
+                if value == tostring(plr.Name) then
+                    value = ""
+                    SelectButton.Text = "未选择"
+                    if p121 then p121("") end
+                end
+                if List.Visible then refresh() end
+            end))
+
+            n6 += 1
+            n7 = n7 + 32 + 3
+            Frame4.Size = UDim2.new(1, 0, 0, n7)
+            Frame.Size = UDim2.new(0.08, 0, 0, n7 + 32)
+            refresh()
+
+            return {
+                get = function() return value end,
+                set = function(v)
+                    value = tostring(v or "")
+                    local found = t4.value1:FindFirstChild(value)
+                    if found then
+                        SelectButton.Text = tostring(found.DisplayName) .. " (" .. tostring(found.Name) .. ")"
+                    else
+                        SelectButton.Text = value ~= "" and value or "未选择"
+                    end
+                    if p121 then p121(value, found) end
+                end,
+                destroy = function()
+                    for _, c in ipairs(connections) do c:Disconnect() end
+                    FrameSelect:Destroy()
+                end
+            }
+        end,
+			button = function(p109, p110)
+            local Frame9 = Instance.new("Frame", Frame4)
+
+            Frame9.LayoutOrder = n6 + 1
+            Frame9.Size = UDim2.new(0.96, 0, 0, 24)
+            Frame9.BorderSizePixel = 0
+            Frame9.BackgroundTransparency = 1
+
+            local TextButton5 = Instance.new("TextButton", Frame9)
+
+            TextButton5.LayoutOrder = 0
+            TextButton5.TextScaled = true
+            TextButton5.BackgroundColor3 = Color3.fromRGB(35, 35, 40)
+            TextButton5.Text = tostring(p109)
+            TextButton5.TextColor3 = Color3.fromRGB(255, 255, 255)
+            TextButton5.Size = UDim2.new(1, 0, 1, 0)
+            TextButton5.FontFace = font
+            TextButton5.BorderSizePixel = 0
+            TextButton5.AutoButtonColor = false
+            hovercolor(TextButton5, Color3.fromRGB(35, 35, 40), Color3.fromRGB(45, 45, 50), Color3.fromRGB(25, 25, 30))
+            n6 += 1
+            n7 = n7 + 24 + 3
+            Frame4.Size = UDim2.new(1, 0, 0, n7)
+            Frame.Size = UDim2.new(0.08, 0, 0, n7 + 32)
+            Instance.new("UICorner", TextButton5).CornerRadius = UDim.new(0, 5)
+            TextButton5.MouseButton1Down:Connect(function()
+                p110()
+            end)
+
+            return TextButton5
+        end,
+			label = function(p111)
+            local Frame10 = Instance.new("Frame", Frame4)
+
+            Frame10.LayoutOrder = n6 + 1
+            Frame10.Size = UDim2.new(0.96, 0, 0, 24)
+            Frame10.BorderSizePixel = 0
+            Frame10.BackgroundTransparency = 1
+
+            local TextLabel = Instance.new("TextLabel", Frame10)
+
+            TextLabel.LayoutOrder = 0
+            TextLabel.TextScaled = true
+            TextLabel.BackgroundTransparency = 1
+            TextLabel.Text = tostring(p111)
+            TextLabel.TextColor3 = Color3.fromRGB(200, 200, 200)
+            TextLabel.Size = UDim2.new(1, 0, 1, 0)
+            TextLabel.FontFace = font
+            TextLabel.BorderSizePixel = 0
+            n6 += 1
+            n7 = n7 + 24 + 3
+            Frame4.Size = UDim2.new(1, 0, 0, n7)
+            Frame.Size = UDim2.new(0.08, 0, 0, n7 + 32)
+        end,
+			hide = function()
+            Frame.Visible = false
+        end,
+			show = function()
+            Frame.Visible = true
+        end,
+			delete = function()
+            u610 = false
+            Frame:Destroy()
+        end,
+			frame = Frame,
+			initPos = uDim2
+		}
+    end
+    function t16.delete()
+        u373 = false
+        ScreenGui:Destroy()
+    end
+
+    return t16
+end
+local function v79()
+    local ScreenGui = Instance.new("ScreenGui")
+
+    ScreenGui.Name = "JesusPrank"
+    ScreenGui.ResetOnSpawn = false
+    ScreenGui.IgnoreGuiInset = true
+    ScreenGui.Parent = t4.value7
+
+    local ImageLabel = Instance.new("ImageLabel")
+
+    ImageLabel.Image = "rbxassetid://104687094137451"
+    ImageLabel.Size = UDim2.new(1, 0, 1, 0)
+    ImageLabel.Position = UDim2.new(0, 0, 0, 0)
+    ImageLabel.AnchorPoint = Vector2.new(0, 0)
+    ImageLabel.ScaleType = Enum.ScaleType.Stretch
+    ImageLabel.BackgroundColor3 = Color3.new(0, 0, 0)
+    ImageLabel.BackgroundTransparency = 0
+    ImageLabel.BorderSizePixel = 0
+    ImageLabel.ZIndex = 9999
+    ImageLabel.Parent = ScreenGui
+
+    local Sound = Instance.new("Sound")
+
+    Sound.SoundId = "rbxassetid://111348030271382"
+    Sound.Looped = false
+    Sound.Volume = 78.13
+    Sound.Parent = ScreenGui
+    task.delay(0.1, function()
+        Sound:Play()
+    end)
+    task.delay(6.1, function()
+        ScreenGui:Destroy()
+    end)
+end
+local v80 = (function(p112, p113, p114, p115, p116, p117)
+    return function()
+        local t17 = {
+			value1 = p112[1](),
+			value2 = {},
+			value3 = {},
+			value4 = {},
+			value5 = {},
+			value6 = {},
+			value7 = nil,
+			value8 = true,
+			value9 = false,
+			value10 = 0.2,
+			value11 = 0,
+			value12 = false,
+			value13 = 0.5,
+			value14 = nil
+		}
+
+        local function v620()
+            local Character = t4.value8.Character
+
+            if not Character then
+                return
+            end
+
+            local ArtilleryToolHandler = Character:FindFirstChild("ArtilleryToolHandler")
+
+            if ArtilleryToolHandler and ArtilleryToolHandler:IsA("LocalScript") then
+                local v679 = getsenv(ArtilleryToolHandler)
+                local v680 = v679
+
+                if v679 then
+                    v680 = v679.ToolData and v679.ToolData.Properties
+                end
+
+                if v680 then
+                    v679.ToolData.Properties.AnimationTimeCoefficient = t17.value13
+                end
+            end
+        end
+        local function v621()
+            if t17.value14 then
+                t17.value14:Disconnect()
+                t17.value14 = nil
+            end
+
+            if t17.value12 then
+                t17.value14 = t4.value2.RenderStepped:Connect(function()
+                    if t17.value12 then
+                        v620()
+                    end
+                end)
+            end
+        end
+        local function v622(p118)
+            t17.value12 = p118
+
+            if p118 then
+                v620()
+                v621()
+
+                return
+            end
+
+            if t17.value14 then
+                t17.value14:Disconnect()
+                t17.value14 = nil
+            end
+        end
+        local function v623()
+            if #t17.value3 == 0 then
+                return
+            end
+
+            local n8 = 0
+            local n9 = 0
+
+            for _, v in ipairs(t17.value3) do
+                if v.frame and v.frame.Visible then
+                    local framePosition = v.frame.Position
+                    local v687 = framePosition.X.Scale + 0.08
+
+                    if n8 < v687 then
+                        n8 = v687
+                    end
+
+                    if n9 == 0 then
+                        n9 = framePosition.Y.Scale
+                    end
+                end
+            end
+
+            local v688 = n8 + 0.005
+
+            for _, v in ipairs(t17.value5) do
+                if v.frame.Visible then
+                    v.frame.Position = UDim2.new(v688, 0, n9, 0)
+                    v688 += 0.085
+                end
+            end
+        end
+        local function v624()
+            for _, v in ipairs(t17.value5) do
+                t17.value6[v] = v.frame.Visible
+            end
+        end
+        local function v625()
+            for _, v in ipairs(t17.value5) do
+                if t17.value6[v] then
+                    v.show()
+                else
+                    v.hide()
+                end
+            end
+        end
+        local function v626()
+            for _, v in ipairs(t17.value3) do
+                v.show()
+            end
+
+            if t17.value9 then
+                for _, v in ipairs(t17.value5) do
+                    v.hide()
+                    t17.value6[v] = false
+                end
+
+                t17.value9 = false
+            else
+                v625()
+            end
+
+            t17.value8 = true
+
+            if t17.value7 then
+                t17.value7.Visible = false
+            end
+
+            v623()
+        end
+        local function v627()
+            v624()
+
+            for _, v in ipairs(t17.value3) do
+                v.hide()
+            end
+
+            for _, v in ipairs(t17.value5) do
+                v.hide()
+            end
+
+            t17.value8 = false
+
+            if t17.value7 then
+                t17.value7.Visible = true
+            end
+        end
+
+        function t17.value15()
+            if t17.value8 then
+                v627()
+
+                return
+            end
+
+            v626()
+        end
+
+        t17.value16 = t17.value1.window(t4.value19.MainMenu)
+        table.insert(t17.value2, t17.value16)
+        table.insert(t17.value3, t17.value16)
+        t17.value16.button(t4.value19.FogRemoval, function()
+            local Lighting = game:GetService("Lighting")
+
+            Lighting.FogEnd = 100000
+
+            local GetDescendants = Lighting.GetDescendants
+
+            Lighting.FogStart = 100000
+
+            for _, v in ipairs(GetDescendants(Lighting)) do
+                if v:IsA("Atmosphere") then
+                    v:Destroy()
+                end
+            end
+
+            t4.value26("除雾已启用", "优化")
+        end)
+        t17.value16.button(t4.value19.ShrinkToGUI, function()
+            if t17.value8 then
+                v624()
+
+                for _, v in ipairs(t17.value3) do
+                    v.hide()
+                end
+
+                for _, v in ipairs(t17.value5) do
+                    v.hide()
+                end
+
+                for k, _ in pairs(t17.value6) do
+                    t17.value6[k] = false
+                end
+
+                t17.value8 = false
+                t17.value9 = true
+
+                if t17.value7 then
+                    t17.value7.Visible = true
+                end
+
+                t4.value26("UI已缩小")
+
+                return
+            end
+
+            t4.value26("UI已处于隐藏状态")
+        end)
+        t17.value16.button(t4.value19.ResetUIPosition, function()
+            for _, v in ipairs(t17.value3) do
+                if v.frame and v.initPos then
+                    v.frame.Position = v.initPos
+                end
+            end
+
+            v623()
+            t4.value26("UI位置已重置")
+        end)
+        t17.value17 = false
+        t17.value16.button(t4.value19.HideUI, function()
+            t17.value17 = not t17.value17
+
+            if t17.value17 then
+                for _, v in ipairs(t17.value3) do
+                    if v ~= t17.value16 then
+                        v.hide()
+                    end
+                end
+
+                for _, v in pairs(t17.value4) do
+                    if v then
+                        v.hide()
+                    end
+                end
+
+                t4.value26("UI已隐藏")
+
+                return
+            end
+
+            for _, v in ipairs(t17.value3) do
+                v.show()
+            end
+
+            t4.value26("UI已显示")
+        end)
+        t17.value16.button(t4.value19.CloseUI, ((function(p119, p120)
+            return function()
+                v43(false)
+                v47(false)
+                v63(false)
+                t4.value106 = false
+                p119[1]()
+                v59()
+                t4.value109 = false
+                t4.value111 = false
+                t4.value115(false)
+                v67()
+                HorseSpeedEnabled = false
+                AutoRepairEnabled = false
+
+                if AutoRepairLoop then
+                    AutoRepairLoop:Disconnect()
+                end
+
+                t4.value116 = false
+                v71()
+                t4.value88 = false
+                v53()
+                t4.value123 = false
+                v72(false)
+                t4.value125 = false
+                v74()
+                v62()
+                v75(false)
+                t4.value130 = false
+                p120[1]()
+                t4.value133 = false
+                v78()
+                t4.value28 = false
+                t4.value27 = false
+
+                if t17.value14 then
+                    t17.value14:Disconnect()
+                    t17.value14 = nil
+                end
+
+                if t4.value59 then
+                    t4.value59:Destroy()
+                    t4.value59 = nil
+                end
+
+                t17.value1.delete()
+
+                if t17.value7 then
+                    t17.value7.Parent = nil
+                end
+
+                t4.value26("UI已关闭")
+                v79()
+            end
+        end)(p113, p114)))
+
+        local v628 = t17.value1.window(t4.value19.GUN)
+
+        table.insert(t17.value2, v628)
+        table.insert(t17.value3, v628)
+        v628.toggle(t4.value19.AimBot, false, function(p121)
+            v43(p121)
+
+            if p121 then
+                if not t17.value4.aimbot then
+                    local v726 = t17.value1.window(t4.value19.AimBot .. " " .. t4.value19.Settings, true)
+                    table.insert(t17.value2, v726)
+                    t17.value4.aimbot = v726
+                    table.insert(t17.value5, v726)
+                    t17.value6[v726] = false
+                    v726.toggle(t4.value19.SilentMode, t4.value33, function(p122)
+                        v44(p122)
+                    end)
+                    v726.toggle(t4.value19.MissChance, t4.value41, function(p123)
+                        t4.value41 = p123
+                    end)
+                    local u727
+                    u727 = v726.button(t4.value19.AimPart .. ": " .. t4.value34, function()
+                        local t18 = {
+							"Head",
+							"HumanoidRootPart",
+							"Random"
+						}
+                        local n10 = 1
+
+                        for i, v in ipairs(t18) do
+                            if v == t4.value34 then
+                                n10 = i
+
+                                break
+                            end
+                        end
+
+                        t4.value34 = t18[n10 % #t18 + 1]
+                        u727.Text = t4.value19.AimPart .. ": " .. t4.value34
+                    end)
+                    local u728
+                    local function v728()
+                        if t4.value110 == "Health" then
+                            return t4.value19.PriorityHealth
+                        end
+                        return t4.value19.PriorityCrosshair
+                    end
+                    u728 = v726.button(t4.value19.TargetPriority .. ": " .. v728(), function()
+                        if t4.value110 == "Crosshair" then
+                            t4.value110 = "Health"
+                        else
+                            t4.value110 = "Crosshair"
+                        end
+                        u728.Text = t4.value19.TargetPriority .. ": " .. v728()
+                        t4.value50 = nil
+                        t4.value51 = nil
+                        t4.value46 = nil
+                        t4.value47 = nil
+                    end)
+                    v726.slider(t4.value19.MaxDistance, 10, 1500, 10, t4.value35, function(p124)
+                        t4.value35 = p124
+                    end)
+                    v726.toggle(t4.value19.WallCheck, t4.value36, function(p125)
+                        t4.value36 = p125
+                    end)
+                    v726.toggle(t4.value19.RaiseCheck, t4.value37, function(p126)
+                        t4.value37 = p126
+                    end)
+                    v623()
+
+                    return
+                end
+
+                t17.value4.aimbot:show()
+
+                local aimbot = t17.value4.aimbot
+
+                t17.value6[aimbot] = true
+                v623()
+
+                return
+            end
+
+            if t17.value4.aimbot then
+                t17.value4.aimbot:hide()
+
+                local aimbot = t17.value4.aimbot
+
+                t17.value6[aimbot] = false
+                v623()
+            end
+        end)
+        v628.toggle(t4.value19.BulletAura, false, function(p127)
+            v47(p127)
+
+            if p127 then
+                if not t17.value4.bulletaura then
+                    local v731 = t17.value1.window(t4.value19.BulletAura .. " " .. t4.value19.Settings, true)
+                    table.insert(t17.value2, v731)
+                    t17.value4.bulletaura = v731
+                    table.insert(t17.value5, v731)
+                    t17.value6[v731] = false
+                    v731.toggle(t4.value19.TeamCheck, t4.value70, function(p128)
+                        t4.value70 = p128
+                    end)
+                    v731.toggle(t4.value19.WallCheck, t4.value71, function(p129)
+                        t4.value71 = p129
+                    end)
+                    local u732
+                    u732 = v731.button(t4.value19.AimPart .. ": " .. t4.value72, function()
+                        local t19 = {
+							"Head",
+							"HumanoidRootPart",
+							"Random"
+						}
+                        local n11 = 1
+
+                        for i, v in ipairs(t19) do
+                            if v == t4.value72 then
+                                n11 = i
+
+                                break
+                            end
+                        end
+
+                        t4.value72 = t19[n11 % #t19 + 1]
+                        u732.Text = t4.value19.AimPart .. ": " .. t4.value72
+                    end)
+                    v731.slider(t4.value19.MaxDistance, 10, 1500, 10, t4.value73, function(p130)
+                        t4.value73 = p130
+                    end)
+                    v731.toggle(t4.value19.FixedUI, t4.value75, function(p131)
+                        t4.value75 = p131
+
+                        if t4.value84 then
+                            t4.value84.Draggable = not p131
+                        end
+                    end)
+                    local u733
+                    local button = v731.button
+                    local v735 = t4.value74 == "Near" and t4.value19.ModeNear
+                    if not v735 then
+                        v735 = t4.value19.ModeCrosshair
+                    end
+                    u733 = button("模式: " .. v735, function()
+                        local t20 = {
+							"Near",
+							"Crosshair"
+						}
+                        local n12 = 1
+
+                        for i, v in ipairs(t20) do
+                            if v == t4.value74 then
+                                n12 = i
+
+                                break
+                            end
+                        end
+
+                        t4.value74 = t20[n12 % #t20 + 1]
+
+                        local v841 = u733
+                        local v842 = t4.value74 == "Near" and t4.value19.ModeNear
+
+                        if not v842 then
+                            v842 = t4.value19.ModeCrosshair
+                        end
+
+                        v841.Text = "模式: " .. v842
+                    end)
+                    v623()
+
+                    return
+                end
+
+                t17.value4.bulletaura:show()
+
+                local bulletaura = t17.value4.bulletaura
+
+                t17.value6[bulletaura] = true
+                v623()
+
+                return
+            end
+
+            if t17.value4.bulletaura then
+                t17.value4.bulletaura:hide()
+
+                local bulletaura = t17.value4.bulletaura
+
+                t17.value6[bulletaura] = false
+                v623()
+            end
+        end)
+        v628.toggle(t4.value19.ShootWalk, false, function(p132)
+            v63(p132)
+        end)
+        v628.toggle(t4.value19.FastReload, false, ((function(p133)
+            return function(p134)
+                t4.value106 = p134
+                p133[1]()
+
+                if p134 then
+                    if not t17.value4.fastreload then
+                        local v844 = t17.value1.window(t4.value19.FastReload .. " " .. t4.value19.Settings, true)
+
+                        table.insert(t17.value2, v844)
+                        t17.value4.fastreload = v844
+                        table.insert(t17.value5, v844)
+                        t17.value6[v844] = false
+
+                        local slider = v844.slider
+                        local ReloadSpeed = t4.value19.ReloadSpeed
+                        local v847 = (function(p135)
+                            return function(p136)
+                                t4.value107 = p136
+                                p135[1]()
+                            end
+                        end)(p133)
+
+                        slider(ReloadSpeed, 0, 1, 0.01, t4.value107, v847)
+                        v844.toggle(t4.value19.RaiseAcceleration, false, function(p136)
+                            t4.value127 = p136
+                            p133[1]()
+                        end)
+                        v623()
+
+                        return
+                    end
+
+                    t17.value4.fastreload:show()
+
+                    local fastreload = t17.value4.fastreload
+
+                    t17.value6[fastreload] = true
+                    v623()
+
+                    return
+                end
+
+                if t17.value4.fastreload then
+                    t17.value4.fastreload:hide()
+
+                    local fastreload = t17.value4.fastreload
+
+                    t17.value6[fastreload] = false
+                    v623()
+                end
+            end
+        end)(p113)))
+        v628.toggle(t4.value19.AutoShoot, false, function(p137)
+            t4.value27 = p137
+
+            if p137 then
+                t4.value28 = true
+                t4.value29 = t4.value31(t4.value30)
+                task.spawn(function()
+                    while t4.value28 and t4.value27 do
+                        pcall(function()
+                            local Character = t4.value8.Character
+
+                            if Character then
+                                local FirearmHandler = Character:FindFirstChild("FirearmHandler")
+
+                                if FirearmHandler then
+                                    local v887 = getsenv(FirearmHandler)
+
+                                    if v887 and v887.BulletFire then
+                                        debug.setupvalue(v887.BulletFire, 1, true)
+                                        v887.PlayAnimation("PresentReady", "PresentFire")
+                                        v887.BulletFire()
+                                    end
+                                end
+                            end
+                        end)
+                        task.wait(t4.value29 / 1000)
+                    end
+                end)
+
+                if not t17.value4.autoshoot then
+                    local v741 = t17.value1.window(t4.value19.AutoShoot .. " " .. t4.value19.Settings, true)
+
+                    table.insert(t17.value2, v741)
+                    t17.value4.autoshoot = v741
+                    table.insert(t17.value5, v741)
+                    t17.value6[v741] = false
+                    v741.slider(t4.value19.FireRate, 1, 100, 1, t4.value30, function(p138)
+                        t4.value30 = p138
+                        t4.value29 = t4.value31(p138)
+                    end)
+                    v623()
+
+                    return
+                end
+
+                t17.value4.autoshoot:show()
+
+                local autoshoot = t17.value4.autoshoot
+
+                t17.value6[autoshoot] = true
+                v623()
+
+                return
+            end
+
+            t4.value28 = false
+
+            if t17.value4.autoshoot then
+                t17.value4.autoshoot:hide()
+
+                local autoshoot = t17.value4.autoshoot
+
+                t17.value6[autoshoot] = false
+                v623()
+            end
+
+            t4.value26(t4.value19.AutoShoot .. " " .. t4.value19.Disabled, t4.value19.GUN)
+        end)
+        v628.button(t4.value19.IncreasedAccuracy, function()
+            v64()
+        end)
+
+        local v629 = t17.value1.window(t4.value19.Tool)
+
+        table.insert(t17.value2, v629)
+        table.insert(t17.value3, v629)
+        v629.toggle(t4.value19.KillAura, false, ((function(p139, p140, p141)
+            return function(p142)
+                p139[1] = p142
+
+                if p142 then
+                    p140[1]()
+
+                    if not t17.value4.killaura then
+                        local v852 = t17.value1.window(t4.value19.KillAura .. " " .. t4.value19.Settings, true)
+
+                        table.insert(t17.value2, v852)
+                        t17.value4.killaura = v852
+                        table.insert(t17.value5, v852)
+                        t17.value6[v852] = false
+
+                        local v853 = (function(p143)
+                            return function(p144)
+                                p143[1] = p144
+                            end
+                        end)(p141)
+
+                        v852.slider(t4.value19.AttackRange, 1, 14, 1, p141[1], v853)
+                        v852.slider(t4.value19.AttackCooldown, 0.6, 1.5, 0.1, t4.value94, function(p145)
+                            t4.value94 = p145
+                        end, true)
+                        v623()
+
+                        return
+                    end
+
+                    t17.value4.killaura:show()
+
+                    local killaura = t17.value4.killaura
+
+                    t17.value6[killaura] = true
+                    v623()
+
+                    return
+                end
+
+                v59()
+
+                if t17.value4.killaura then
+                    t17.value4.killaura:hide()
+
+                    local killaura = t17.value4.killaura
+
+                    t17.value6[killaura] = false
+                    v623()
+                end
+            end
+        end)(p115, p116, p117)))
+        v629.toggle(t4.value19.TurretRotate, false, function(p146)
+            t4.value109 = p146
+
+            if p146 then
+                v65()
+
+                if not t17.value4.turret then
+                    local v748 = t17.value1.window(t4.value19.TurretRotate .. " " .. t4.value19.Settings, true)
+
+                    table.insert(t17.value2, v748)
+                    t17.value4.turret = v748
+                    table.insert(t17.value5, v748)
+                    t17.value6[v748] = false
+                    v748.slider(t4.value19.TurretSpeed, 1, 350, 1, t4.value110, function(p147)
+                        t4.value110 = p147
+                        v65()
+                    end)
+                    v623()
+
+                    return
+                end
+
+                t17.value4.turret:show()
+
+                local turret = t17.value4.turret
+
+                t17.value6[turret] = true
+                v623()
+
+                return
+            end
+
+            if t17.value4.turret then
+                t17.value4.turret:hide()
+
+                local turret = t17.value4.turret
+
+                t17.value6[turret] = false
+                v623()
+            end
+        end)
+        v629.toggle(t4.value19.FastSwing, false, function(p148)
+            t4.value111 = p148
+            t4.value115(p148)
+
+            if p148 then
+                v66()
+
+                if not t17.value4.fastswing then
+                    local v752 = t17.value1.window(t4.value19.FastSwing .. " " .. t4.value19.Settings, true)
+
+                    table.insert(t17.value2, v752)
+                    t17.value4.fastswing = v752
+                    table.insert(t17.value5, v752)
+                    t17.value6[v752] = false
+                    v752.slider(t4.value19.SwingFactor, 1, 5, 0.1, t4.value112, function(p149)
+                        t4.value112 = p149
+
+                        if t4.value111 then
+                            t4.value115(true)
+                        end
+                    end)
+                    v623()
+
+                    return
+                end
+
+                t17.value4.fastswing:show()
+
+                local fastswing = t17.value4.fastswing
+
+                t17.value6[fastswing] = true
+                v623()
+
+                return
+            end
+
+            v67()
+
+            if t17.value4.fastswing then
+                t17.value4.fastswing:hide()
+
+                local fastswing = t17.value4.fastswing
+
+                t17.value6[fastswing] = false
+                v623()
+            end
+        end)
+        v629.toggle(t4.value19.HorseSpeed, false, function(p150)
+            HorseSpeedEnabled = p150
+
+            if p150 then
+                applyHorseSpeed()
+
+                if not t17.value4.horsespeed then
+                    local v756 = t17.value1.window(t4.value19.HorseSpeed .. " " .. t4.value19.Settings, true)
+
+                    table.insert(t17.value2, v756)
+                    t17.value4.horsespeed = v756
+                    table.insert(t17.value5, v756)
+                    t17.value6[v756] = false
+                    v756.slider(t4.value19.HorseAcceleration, 1, 20, 1, HorseSpeedSettings.Acceleration, function(p151)
+                        HorseSpeedSettings.Acceleration = p151
+                        applyHorseSpeed()
+                    end)
+                    v756.slider(t4.value19.HorseCanter, 10, 100, 1, HorseSpeedSettings.CanterSpeed, function(p152)
+                        HorseSpeedSettings.CanterSpeed = p152
+                        applyHorseSpeed()
+                    end)
+                    v756.slider(t4.value19.HorseTurn, 0.01, 0.5, 0.01, HorseSpeedSettings.MaxTurnSpeed, function(p153)
+                        HorseSpeedSettings.MaxTurnSpeed = p153
+                        applyHorseSpeed()
+                    end)
+                    v756.slider(t4.value19.HorseClimb, 0.01, 0.5, 0.01, HorseSpeedSettings.MaxInclineAngle, function(p154)
+                        HorseSpeedSettings.MaxInclineAngle = p154
+                        applyHorseSpeed()
+                    end)
+                    v623()
+
+                    return
+                end
+
+                t17.value4.horsespeed:show()
+
+                local horsespeed = t17.value4.horsespeed
+
+                t17.value6[horsespeed] = true
+                v623()
+
+                return
+            end
+
+            if t17.value4.horsespeed then
+                t17.value4.horsespeed:hide()
+
+                local horsespeed = t17.value4.horsespeed
+
+                t17.value6[horsespeed] = false
+                v623()
+            end
+        end)
+        v629.toggle(t4.value19.AutoRepair, false, function(p155)
+            AutoRepairEnabled = p155
+
+            if p155 then
+                if AutoRepairLoop then
+                    AutoRepairLoop:Disconnect()
+                end
+
+                AutoRepairLoop = t4.value2.RenderStepped:Connect(function()
+                    if AutoRepairEnabled then
+                        local v862 = t4.value10()
+
+                        if v862 - t17.value11 >= t17.value10 then
+                            t17.value11 = v862
+                            autoRepair()
+                        end
+                    end
+                end)
+
+                if not t17.value4.autorepair then
+                    local v760 = t17.value1.window(t4.value19.AutoRepair .. " " .. t4.value19.Settings, true)
+
+                    table.insert(t17.value2, v760)
+                    t17.value4.autorepair = v760
+                    table.insert(t17.value5, v760)
+                    t17.value6[v760] = false
+                    v760.slider(t4.value19.RepairInterval, 0.1, 2, 0.1, t17.value10, function(p156)
+                        t17.value10 = p156
+                    end)
+                    v623()
+
+                    return
+                end
+
+                t17.value4.autorepair:show()
+
+                local autorepair = t17.value4.autorepair
+
+                t17.value6[autorepair] = true
+                v623()
+
+                return
+            end
+
+            if AutoRepairLoop then
+                AutoRepairLoop:Disconnect()
+                AutoRepairLoop = nil
+            end
+
+            if t17.value4.autorepair then
+                t17.value4.autorepair:hide()
+
+                local autorepair = t17.value4.autorepair
+
+                t17.value6[autorepair] = false
+                v623()
+            end
+        end)
+        v629.toggle(t4.value19.RammerSpeed, false, function(p157)
+            v622(p157)
+
+            if p157 then
+                if not t17.value4.rammerspeed then
+                    local v764 = t17.value1.window(t4.value19.RammerSpeed .. " " .. t4.value19.Settings, true)
+
+                    table.insert(t17.value2, v764)
+                    t17.value4.rammerspeed = v764
+                    table.insert(t17.value5, v764)
+                    t17.value6[v764] = false
+                    v764.slider(t4.value19.RammerSpeedValue, 0.01, 0.8, 0.01, t17.value13, function(p158)
+                        t17.value13 = p158
+
+                        if t17.value12 then
+                            v620()
+                        end
+                    end)
+                    v623()
+
+                    return
+                end
+
+                t17.value4.rammerspeed:show()
+
+                local rammerspeed = t17.value4.rammerspeed
+
+                t17.value6[rammerspeed] = true
+                v623()
+
+                return
+            end
+
+            if t17.value4.rammerspeed then
+                t17.value4.rammerspeed:hide()
+
+                local rammerspeed = t17.value4.rammerspeed
+
+                t17.value6[rammerspeed] = false
+                v623()
+            end
+        end)
+
+        local v630 = t17.value1.window(t4.value19.Player)
+
+        table.insert(t17.value2, v630)
+        table.insert(t17.value3, v630)
+        v630.toggle(t4.value19.HitBox, false, function(p159)
+            t4.value116 = p159
+
+            if p159 then
+                v70()
+
+                if not t17.value4.hitbox then
+                    local v768 = t17.value1.window(t4.value19.HitBox .. " " .. t4.value19.Settings, true)
+
+                    table.insert(t17.value2, v768)
+                    t17.value4.hitbox = v768
+                    table.insert(t17.value5, v768)
+                    t17.value6[v768] = false
+                    v768.toggle(t4.value19.TeamCheck, t4.value117, function(p160)
+                        t4.value117 = p160
+                    end)
+                    v768.slider(t4.value19.ExpandSize, 1, 4, 1, t4.value118, function(p161)
+                        t4.value118 = p161
+                    end)
+                    v768.slider(t4.value19.HitboxTransparency, 0, 1, 0.05, t4.value119, function(p162)
+                        t4.value119 = p162
+                    end)
+                    v768.toggle(t4.value19.OnlyMelee, t4.value120, function(p163)
+                        t4.value120 = p163
+
+                        if t4.value116 then
+                            v71()
+                            v70()
+                        end
+                    end)
+                    v623()
+
+                    return
+                end
+
+                t17.value4.hitbox:show()
+
+                local hitbox = t17.value4.hitbox
+
+                t17.value6[hitbox] = true
+                v623()
+
+                return
+            end
+
+            v71()
+
+            if t17.value4.hitbox then
+                t17.value4.hitbox:hide()
+
+                local hitbox = t17.value4.hitbox
+
+                t17.value6[hitbox] = false
+                v623()
+            end
+        end)
+        v630.toggle(t4.value19.ESP, false, function(p164)
+            t4.value88 = p164
+            v53()
+
+            if p164 then
+                v54()
+
+                if not t17.value4.esp then
+                    local v772 = t17.value1.window(t4.value19.ESP .. " " .. t4.value19.Settings, true)
+
+                    table.insert(t17.value2, v772)
+                    t17.value4.esp = v772
+                    table.insert(t17.value5, v772)
+                    t17.value6[v772] = false
+                    v772.toggle(t4.value19.SimpleChams, t4.value90, function(p165)
+                        t4.value90 = p165
+                        v53()
+                    end)
+                    v772.toggle(t4.value19.TeamCheck, t4.value89, function(p166)
+                        t4.value89 = p166
+                        v53()
+                    end)
+                    v772.toggle(t4.value19.HealthBar, t4.value94, function(p167)
+                        t4.value94 = p167
+                        v53()
+                    end)
+                    v772.toggle(t4.value19.SpecialESP, false, function(p168)
+                        t4.value96 = p168
+                        v53()
+                    end)
+                    v772.playerselect(t4.value19.SpecialPlayer, function(p169)
+                        t4.value135 = p169
+                        v53()
+                    end, t4.value135)
+                    v772.label(t4.value19.SpecialESPColor)
+                    v772.slider(t4.value19.SpecialESPR, 0, 255, 1, t4.value136, function(p170)
+                        t4.value136 = p170
+                        v53()
+                    end)
+                    v772.slider(t4.value19.SpecialESPG, 0, 255, 1, t4.value137, function(p171)
+                        t4.value137 = p171
+                        v53()
+                    end)
+                    v772.slider(t4.value19.SpecialESPB, 0, 255, 1, t4.value138, function(p172)
+                        t4.value138 = p172
+                        v53()
+                    end)
+                    v623()
+
+                    return
+                end
+
+                t17.value4.esp:show()
+
+                local esp = t17.value4.esp
+
+                t17.value6[esp] = true
+                v623()
+
+                return
+            end
+
+            if t4.value93 then
+                task.cancel(t4.value93)
+                t4.value93 = nil
+            end
+
+            if t17.value4.esp then
+                t17.value4.esp:hide()
+
+                local esp = t17.value4.esp
+
+                t17.value6[esp] = false
+                v623()
+            end
+        end)
+        v630.toggle(t4.value19.AntiDrown, false, function(p166)
+            t4.value123 = p166
+            v72(p166)
+        end)
+        v630.toggle(t4.value19.HighJump, false, function(p167)
+            t4.value125 = p167
+
+            if p167 then
+                v73()
+
+                if not t17.value4.highjump then
+                    local v777 = t17.value1.window(t4.value19.HighJump .. " " .. t4.value19.Settings, true)
+
+                    table.insert(t17.value2, v777)
+                    t17.value4.highjump = v777
+                    table.insert(t17.value5, v777)
+                    t17.value6[v777] = false
+                    v777.label("触发键: 空格 / 触摸跳跃按钮")
+                    v777.slider(t4.value19.JumpPower, 10, 200, 1, t4.value126, function(p168)
+                        t4.value126 = p168
+                    end)
+                    v623()
+
+                    return
+                end
+
+                t17.value4.highjump:show()
+
+                local highjump = t17.value4.highjump
+
+                t17.value6[highjump] = true
+                v623()
+
+                return
+            end
+
+            v74()
+
+            if t17.value4.highjump then
+                t17.value4.highjump:hide()
+
+                local highjump = t17.value4.highjump
+
+                t17.value6[highjump] = false
+                v623()
+            end
+        end)
+        v630.toggle(t4.value19.Teleport, false, function(p169)
+            if p169 then
+                local v781 = v60()
+
+                if #v781 > 0 then
+                    v61(v781[1])
+
+                    return
+                end
+
+                t4.value26("没有可传送的目标")
+
+                return
+            end
+
+            v62()
+        end)
+        v630.toggle(t4.value19.Noclip, false, function(p170)
+            v75(p170)
+        end)
+        v630.toggle(t4.value19.SpeedMod, false, ((function(p171)
+            return function(p172)
+                t4.value130 = p172
+
+                if p172 then
+                    v76()
+
+                    if not t17.value4.speedmod then
+                        local v872 = t17.value1.window(t4.value19.SpeedMod .. " " .. t4.value19.Settings, true)
+
+                        table.insert(t17.value2, v872)
+                        t17.value4.speedmod = v872
+                        table.insert(t17.value5, v872)
+                        t17.value6[v872] = false
+                        v872.slider(t4.value19.SpeedValue, 1, 100, 1, t4.value131, function(p173)
+                            t4.value131 = p173
+                        end)
+                        v623()
+
+                        return
+                    end
+
+                    t17.value4.speedmod:show()
+
+                    local speedmod = t17.value4.speedmod
+
+                    t17.value6[speedmod] = true
+                    v623()
+
+                    return
+                end
+
+                p171[1]()
+
+                if t17.value4.speedmod then
+                    t17.value4.speedmod:hide()
+
+                    local speedmod = t17.value4.speedmod
+
+                    t17.value6[speedmod] = false
+                    v623()
+                end
+            end
+        end)(p114)))
+        v630.toggle(t4.value19.Spider, false, function(p174)
+            t4.value133 = p174
+
+            if p174 then
+                v77()
+
+                return
+            end
+
+            v78()
+        end);
+        (function()
+            if t17.value7 then
+                return
+            end
+
+            local ScreenGui = Instance.new("ScreenGui")
+
+            ScreenGui.Name = "PureFloatingBall"
+            ScreenGui.Parent = t4.value7
+            ScreenGui.ResetOnSpawn = false
+
+            local TextButton = Instance.new("TextButton")
+
+            TextButton.Size = UDim2.new(0, 35, 0, 35)
+            TextButton.Position = UDim2.new(0.01, 0, 0.01, 0)
+            TextButton.BackgroundColor3 = Color3.fromRGB(55, 54, 59)
+            TextButton.Text = "GUI"
+            TextButton.TextColor3 = Color3.fromRGB(245, 245, 245)
+            TextButton.TextSize = 22
+            TextButton.Font = Enum.Font.GothamBold
+            TextButton.AutoButtonColor = false
+            TextButton.Parent = ScreenGui
+            Instance.new("UICorner", TextButton).CornerRadius = UDim.new(0, 10)
+            TextButton.Active = false
+            TextButton.MouseButton1Click:Connect(t17.value15)
+            t17.value7 = TextButton
+            t17.value7.Visible = false
+        end)()
+        t4.value66()
+        t4.value26(t4.value19.ScriptLoaded, t4.value19.Success)
+    end
+end)(t2[1], t2[25], t2[28], t2[23], t2[19], t2[22])
+
+pcall(v80)
+t4.value8.CharacterRemoving:Connect(function()
+    t4.value45 = nil
+    t4.value46 = nil
+    t4.value47 = nil
+    t4.value50 = nil
+    t4.value51 = nil
+end)
+t4.value8.CharacterAdded:Connect(((function(p175, p176, p177, p178)
+    return function()
+        task.wait(1)
+        t4.value45 = nil
+        t4.value46 = nil
+        t4.value47 = nil
+        t4.value50 = nil
+        t4.value51 = nil
+
+        if t4.value106 then
+            p175[1]()
+        end
+
+        if p176[1] then
+            p177[1]()
+        end
+
+        if t4.value109 then
+            v65()
+        end
+
+        if t4.value111 then
+            t4.value115(true)
+            v66()
+        end
+
+        if HorseSpeedEnabled then
+            applyHorseSpeed()
+        end
+
+        if AutoRepairEnabled then
+            if AutoRepairLoop then
+                AutoRepairLoop:Disconnect()
+            end
+
+            AutoRepairLoop = t4.value2.RenderStepped:Connect(function()
+                if AutoRepairEnabled and t4.value10() - lastRepairTime >= AutoRepairInterval then
+                    lastRepairTime = t4.value10()
+                    autoRepair()
+                end
+            end)
+        end
+
+        if t4.value116 then
+            v70()
+        end
+
+        if t4.value88 then
+            v53()
+        end
+
+        if t4.value123 then
+            v72(true)
+        end
+
+        if t4.value125 then
+            v73()
+        end
+
+        if t4.value99 and t4.value100 then
+            v61(t4.value100)
+        end
+
+        if p178[1] then
+            v75(true)
+        end
+
+        if t4.value130 then
+            v76()
+        end
+
+        if t4.value133 then
+            v77()
+        end
+
+        if t4.value32 then
+            if not t4.value43 then
+                t4.value66()
+            end
+
+            if not t4.value33 then
+                t4.value67()
+            end
+
+            v42()
+        end
+
+        if t4.value27 then
+            t4.value28 = true
+            t4.value29 = t4.value31(t4.value30)
+            task.spawn(function()
+                while t4.value28 and t4.value27 do
+                    pcall(function()
+                        local Character = t4.value8.Character
+
+                        if Character then
+                            local FirearmHandler = Character:FindFirstChild("FirearmHandler")
+
+                            if FirearmHandler then
+                                local v877 = getsenv(FirearmHandler)
+
+                                if v877 and v877.BulletFire then
+                                    debug.setupvalue(v877.BulletFire, 1, true)
+                                    v877.PlayAnimation("PresentReady", "PresentFire")
+                                    v877.BulletFire()
+                                end
+                            end
+                        end
+                    end)
+                    task.wait(t4.value29 / 1000)
+                end
+            end)
+        end
+    end
+end)(t2[25], t2[23], t2[19], t2[27])))
+t4.value1.PlayerRemoving:Connect(((function(p179, p180)
+    return function(p181)
+        if p181 == t4.value8 then
+            v43(false)
+            v47(false)
+            v63(false)
+            t4.value106 = false
+            p179[1]()
+            v59()
+            t4.value109 = false
+            t4.value111 = false
+            t4.value115(false)
+            v67()
+            HorseSpeedEnabled = false
+            AutoRepairEnabled = false
+
+            if AutoRepairLoop then
+                AutoRepairLoop:Disconnect()
+            end
+
+            t4.value116 = false
+            v71()
+            t4.value88 = false
+            v53()
+            t4.value123 = false
+            v72(false)
+            t4.value125 = false
+            v74()
+            v62()
+            v75(false)
+            t4.value130 = false
+            p180[1]()
+            t4.value133 = false
+            v78()
+            t4.value28 = false
+            t4.value27 = false
+
+            if t4.value59 then
+                t4.value59:Destroy()
+                t4.value59 = nil
+            end
+        end
+    end
+end)(t2[25], t2[28])))
